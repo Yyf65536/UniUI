@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use UniUI in academic work, please cite the paper."
+title: "UniUI: A Unified Framework for Multi-Platform UI Code Generation via Semantic-Aware DSL"
+authors:
+  - family-names: Yang
+    given-names: Yifan
+  - family-names: Zhang
+    given-names: Yulei
+  - family-names: Tang
+    given-names: Linxiao
+  - family-names: Zhang
+    given-names: Zejun
+  - family-names: Xing
+    given-names: Zhenchang
+  - family-names: Han
+    given-names: Junxiao
+  - family-names: Xia
+    given-names: Xin
+  - family-names: Bao
+    given-names: Lingfeng
+date-released: "2026-07-01"
+repository-code: "https://github.com/Yyf65536/UniUI"
+license: MIT
+abstract: "UniUI is a semantic-aware DSL pipeline for multi-platform UI code generation from screenshots."

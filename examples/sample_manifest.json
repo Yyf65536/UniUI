@@ -1,0 +1,12 @@
+{
+  "samples": [
+    {
+      "id": "0",
+      "screenshot": "data/screenshots/0.png",
+      "grouping_json": "data/grouping/0_function.json",
+      "grouping_image": "data/grouping/0.png",
+      "uied_json": "data/uied/0.json",
+      "uied_image": "data/uied/0.png"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+*.env
+secrets.*
+
+# Datasets, rendered outputs, and experiment results
+data/
+datasets/
+processed_datasets/
+web_datasets/
+results/
+results_old/
+evaluation/
+evaluation-copy/
+outputs/
+output/
+logs/
+*.log
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.html
+*.tsx
+*.dart
+
+# Local IDE and notebook state
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.ipynb
+
+# Node/Expo/Flutter build artifacts
+node_modules/
+dist/
+build/
+.expo/
+.dart_tool/

@@ -1,0 +1,15 @@
+anthropic>=0.42.0
+dashscope>=1.24.0
+openai>=2.0.0
+pillow>=10.0.0
+pyyaml>=6.0.0
+tqdm>=4.66.0
+
+# Optional evaluation dependencies
+clip @ git+https://github.com/openai/CLIP.git
+lpips>=0.1.4
+numpy>=1.26.0
+scikit-image>=0.24.0
+torch>=2.0.0
+torchvision>=0.17.0
+transformers>=4.45.0

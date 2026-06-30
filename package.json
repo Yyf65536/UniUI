@@ -1,0 +1,12 @@
+{
+  "name": "uniui-renderers",
+  "private": true,
+  "description": "Renderer helper scripts for UniUI.",
+  "scripts": {
+    "check:expo-renderer": "node --check renderers/expo-render.js",
+    "check:html-renderer": "node --check renderers/html-render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
