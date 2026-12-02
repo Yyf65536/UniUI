@@ -1,0 +1,29 @@
+[
+  {
+    "metric": "ssim_rgb_fullframe_v1",
+    "n": 134,
+    "means": {
+      "full": 0.7540998106846126,
+      "declarui": 0.6624029781686325,
+      "image_only": 0.6624469082162904
+    }
+  },
+  {
+    "metric": "lpips_alex_v01",
+    "n": 134,
+    "means": {
+      "full": 0.22143328167609314,
+      "declarui": 0.4276224544355229,
+      "image_only": 0.44038900677392734
+    }
+  },
+  {
+    "metric": "text_box_iou_coverage",
+    "n": 133,
+    "means": {
+      "full": 0.5058443288175279,
+      "declarui": 0.16587242594730614,
+      "image_only": 0.1556813207575939
+    }
+  }
+]

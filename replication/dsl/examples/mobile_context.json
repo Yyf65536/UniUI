@@ -1,0 +1,698 @@
+{
+  "groups": [
+    {
+      "id": "g04",
+      "name": "Primary Action Area",
+      "description": "A prominent blue \"Next\" button spanning the width of the form that submits the entered name information and advances the user to the next step.",
+      "native_box": [
+        0.0,
+        829.5000348909658,
+        1440.0,
+        1148.1123140186917
+      ],
+      "box": [
+        0,
+        216.12785,
+        375,
+        299.1429
+      ],
+      "core_box": [
+        10.4167,
+        224.5958,
+        357.5521,
+        275.1429
+      ],
+      "native_core_box": [
+        40,
+        862,
+        1373,
+        1056
+      ],
+      "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+      "root": {
+        "id": "g04__root",
+        "kind": "row",
+        "role": "Prominent blue Next button spanning the form width that submits the name and advances",
+        "style": {
+          "paddingBottom": 24.0,
+          "paddingLeft": 10.4167,
+          "paddingRight": 17.4479,
+          "paddingTop": 8.46795,
+          "backgroundColor": "#ffffff",
+          "alignItems": "center",
+          "justifyContent": "flex-start",
+          "flexWrap": "nowrap",
+          "width": 375,
+          "height": 83.01505
+        },
+        "children": [
+          {
+            "id": "g04__g04_next",
+            "kind": "button",
+            "role": "Primary blue Next button submitting the name and advancing",
+            "layout": "row",
+            "action": "next",
+            "style": {
+              "borderRadius": 25.5,
+              "height": 50.5471,
+              "width": "100%",
+              "backgroundColor": "#0040dc",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "flexWrap": "nowrap"
+            },
+            "children": [
+              {
+                "id": "g04__g04_next_label",
+                "kind": "text",
+                "role": "Next button label",
+                "text": "Next",
+                "style": {
+                  "fontSize": 20,
+                  "lineHeight": 24,
+                  "color": "#ffffff",
+                  "textAlign": "center",
+                  "fontWeight": "600"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "component": "G04PrimaryAction",
+      "role": "Prominent blue Next button spanning the form width that submits the name and advances"
+    },
+    {
+      "id": "g05",
+      "name": "Account Recovery Area",
+      "description": "A centered text link labeled \"Find my account\" at the bottom of the screen that offers an alternative path for users who need help locating an existing account.",
+      "native_box": [
+        0.0,
+        2106.8877208722743,
+        1440.0,
+        2414.1120598130847
+      ],
+      "box": [
+        0,
+        548.9537,
+        375,
+        629.0016
+      ],
+      "core_box": [
+        10.4167,
+        572.9537,
+        357.5521,
+        605.0016
+      ],
+      "native_core_box": [
+        40,
+        2199,
+        1373,
+        2322
+      ],
+      "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+      "root": {
+        "id": "g05__root",
+        "kind": "row",
+        "role": "Centered text link offering an alternative path to find an existing account",
+        "style": {
+          "paddingTop": 26.0,
+          "backgroundColor": "#ffffff",
+          "alignItems": "flex-start",
+          "justifyContent": "center",
+          "flexWrap": "nowrap",
+          "width": 375,
+          "height": 80.04790000000003
+        },
+        "children": [
+          {
+            "id": "g05__g05_find_link",
+            "kind": "button",
+            "role": "Centered text link to find an existing account",
+            "layout": "row",
+            "action": "find_my_account",
+            "style": {
+              "alignItems": "center",
+              "justifyContent": "center",
+              "flexWrap": "nowrap"
+            },
+            "children": [
+              {
+                "id": "g05__g05_find_label",
+                "kind": "text",
+                "role": "Find my account link label",
+                "text": "Find my account",
+                "style": {
+                  "fontSize": 18,
+                  "lineHeight": 22,
+                  "color": "#0029d8",
+                  "textAlign": "center",
+                  "fontWeight": "600"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "component": "G05AccountRecovery",
+      "role": "Centered text link offering an alternative path to find an existing account"
+    }
+  ],
+  "shallow": {
+    "schema": "uniui-shallow-v2",
+    "background": {
+      "color": "#ffffff"
+    },
+    "groups": [
+      {
+        "id": "g04",
+        "component": "G04PrimaryAction",
+        "role": "Prominent blue Next button spanning the form width that submits the name and advances",
+        "layout": "row"
+      },
+      {
+        "id": "g05",
+        "component": "G05AccountRecovery",
+        "role": "Centered text link offering an alternative path to find an existing account",
+        "layout": "row"
+      }
+    ]
+  },
+  "entry": {
+    "preflight": {
+      "groups": [
+        {
+          "id": "g01",
+          "name": "Back Navigation Area",
+          "description": "A circular back-arrow button at the top-left of the screen that lets the user return to the previous step or screen.",
+          "native_box": [
+            0.0,
+            0.0,
+            1440.0,
+            193.49999252336448
+          ],
+          "box": [
+            0,
+            0,
+            375,
+            50.416799999999995
+          ],
+          "core_box": [
+            10.4167,
+            6.2532,
+            357.5521,
+            46.3782
+          ],
+          "native_core_box": [
+            40,
+            24,
+            1373,
+            178
+          ],
+          "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+          "root": {
+            "id": "g01__root",
+            "kind": "row",
+            "role": "Back navigation button at top-left of screen returning to the previous step",
+            "style": {
+              "paddingLeft": 18,
+              "paddingTop": 10,
+              "backgroundColor": "#ffffff",
+              "alignItems": "flex-start",
+              "justifyContent": "flex-start",
+              "width": 375,
+              "height": 50.416799999999995
+            },
+            "children": [
+              {
+                "id": "g01__backBtn",
+                "kind": "button",
+                "role": "circular back button",
+                "layout": "row",
+                "action": "back",
+                "style": {
+                  "borderRadius": 17.5,
+                  "height": 35,
+                  "width": 35,
+                  "backgroundColor": "#f0f1f2",
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                "children": [
+                  {
+                    "id": "g01__backIcon",
+                    "kind": "icon",
+                    "role": "back arrow glyph",
+                    "icon": "arrow-back",
+                    "style": {
+                      "fontSize": 18,
+                      "lineHeight": 18,
+                      "color": "#1a1a1a",
+                      "textAlign": "center"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "component": "G01BackNav",
+          "role": "Back navigation button at top-left of screen returning to the previous step"
+        },
+        {
+          "id": "g02",
+          "name": "Title and Instruction Area",
+          "description": "Contains the main heading \"What's your name?\" and the supporting instruction \"Enter the name you use in real life.\" to introduce the current onboarding step.",
+          "native_box": [
+            0.0,
+            193.49999252336448,
+            1440.0,
+            505.000062305296
+          ],
+          "box": [
+            0,
+            50.416799999999995,
+            375,
+            131.57875
+          ],
+          "core_box": [
+            10.4167,
+            54.4554,
+            357.5521,
+            121.1567
+          ],
+          "native_core_box": [
+            40,
+            209,
+            1373,
+            465
+          ],
+          "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+          "root": {
+            "id": "g02__root",
+            "kind": "column",
+            "role": "Heading and supporting instruction introducing the current onboarding step",
+            "style": {
+              "gap": 8,
+              "paddingLeft": 17,
+              "paddingRight": 17,
+              "paddingTop": 2,
+              "alignItems": "flex-start",
+              "justifyContent": "flex-start",
+              "width": 375,
+              "height": 81.16195000000002
+            },
+            "children": [
+              {
+                "id": "g02__titleText",
+                "kind": "text",
+                "role": "main heading",
+                "text": "What's your name?",
+                "style": {
+                  "fontSize": 28,
+                  "lineHeight": 36,
+                  "color": "#111111",
+                  "textAlign": "left",
+                  "fontWeight": "bold"
+                }
+              },
+              {
+                "id": "g02__subText",
+                "kind": "text",
+                "role": "supporting instruction",
+                "text": "Enter the name you use in real life.",
+                "style": {
+                  "fontSize": 15,
+                  "lineHeight": 20,
+                  "color": "#1c1c1e",
+                  "textAlign": "left",
+                  "fontWeight": "400"
+                }
+              }
+            ]
+          },
+          "component": "G02TitleBlock",
+          "role": "Heading and supporting instruction introducing the current onboarding step"
+        },
+        {
+          "id": "g03",
+          "name": "Name Input Area",
+          "description": "Includes two side-by-side input fields labeled \"First name\" and \"Last name\" for collecting the user's real name.",
+          "native_box": [
+            0.0,
+            505.000062305296,
+            1440.0,
+            829.5000348909658
+          ],
+          "box": [
+            0,
+            131.57875,
+            375,
+            216.12785
+          ],
+          "core_box": [
+            10.4167,
+            142.0008,
+            357.5521,
+            207.6599
+          ],
+          "native_core_box": [
+            40,
+            545,
+            1373,
+            797
+          ],
+          "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+          "root": {
+            "id": "g03__root",
+            "kind": "row",
+            "role": "Side-by-side first name and last name input fields",
+            "style": {
+              "gap": 12,
+              "paddingLeft": 17,
+              "paddingRight": 17,
+              "paddingTop": 18,
+              "alignItems": "center",
+              "justifyContent": "flex-start",
+              "width": 375,
+              "height": 84.54909999999998
+            },
+            "children": [
+              {
+                "id": "g03__firstNameInput",
+                "kind": "input",
+                "role": "first name field",
+                "placeholder": "First name",
+                "value": "",
+                "placeholderColor": "#6b6f76",
+                "keyboardType": "default",
+                "secureTextEntry": false,
+                "disabled": false,
+                "style": {
+                  "borderRadius": 14,
+                  "borderWidth": 1,
+                  "flex": 1,
+                  "fontSize": 16,
+                  "height": 56,
+                  "lineHeight": 20,
+                  "paddingLeft": 16,
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e7e9",
+                  "color": "#111111",
+                  "textAlign": "left"
+                }
+              },
+              {
+                "id": "g03__lastNameInput",
+                "kind": "input",
+                "role": "last name field",
+                "placeholder": "Last name",
+                "value": "",
+                "placeholderColor": "#6b6f76",
+                "keyboardType": "default",
+                "secureTextEntry": false,
+                "disabled": false,
+                "style": {
+                  "borderRadius": 14,
+                  "borderWidth": 1,
+                  "flex": 1,
+                  "fontSize": 16,
+                  "height": 56,
+                  "lineHeight": 20,
+                  "paddingLeft": 16,
+                  "backgroundColor": "#ffffff",
+                  "borderColor": "#e6e7e9",
+                  "color": "#111111",
+                  "textAlign": "left"
+                }
+              }
+            ]
+          },
+          "component": "G03NameInputs",
+          "role": "Side-by-side first name and last name input fields"
+        },
+        {
+          "id": "g04",
+          "name": "Primary Action Area",
+          "description": "A prominent blue \"Next\" button spanning the width of the form that submits the entered name information and advances the user to the next step.",
+          "native_box": [
+            0.0,
+            829.5000348909658,
+            1440.0,
+            1148.1123140186917
+          ],
+          "box": [
+            0,
+            216.12785,
+            375,
+            299.1429
+          ],
+          "core_box": [
+            10.4167,
+            224.5958,
+            357.5521,
+            275.1429
+          ],
+          "native_core_box": [
+            40,
+            862,
+            1373,
+            1056
+          ],
+          "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+          "root": {
+            "id": "g04__root",
+            "kind": "row",
+            "role": "Prominent blue Next button spanning the form width that submits the name and advances",
+            "style": {
+              "paddingBottom": 24.0,
+              "paddingLeft": 10.4167,
+              "paddingRight": 17.4479,
+              "paddingTop": 8.46795,
+              "backgroundColor": "#ffffff",
+              "alignItems": "center",
+              "justifyContent": "flex-start",
+              "flexWrap": "nowrap",
+              "width": 375,
+              "height": 83.01505
+            },
+            "children": [
+              {
+                "id": "g04__g04_next",
+                "kind": "button",
+                "role": "Primary blue Next button submitting the name and advancing",
+                "layout": "row",
+                "action": "next",
+                "style": {
+                  "borderRadius": 25.5,
+                  "height": 50.5471,
+                  "width": "100%",
+                  "backgroundColor": "#0040dc",
+                  "alignItems": "center",
+                  "justifyContent": "center",
+                  "flexWrap": "nowrap"
+                },
+                "children": [
+                  {
+                    "id": "g04__g04_next_label",
+                    "kind": "text",
+                    "role": "Next button label",
+                    "text": "Next",
+                    "style": {
+                      "fontSize": 20,
+                      "lineHeight": 24,
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "fontWeight": "600"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "component": "G04PrimaryAction",
+          "role": "Prominent blue Next button spanning the form width that submits the name and advances"
+        },
+        {
+          "id": "g05",
+          "name": "Account Recovery Area",
+          "description": "A centered text link labeled \"Find my account\" at the bottom of the screen that offers an alternative path for users who need help locating an existing account.",
+          "native_box": [
+            0.0,
+            2106.8877208722743,
+            1440.0,
+            2414.1120598130847
+          ],
+          "box": [
+            0,
+            548.9537,
+            375,
+            629.0016
+          ],
+          "core_box": [
+            10.4167,
+            572.9537,
+            357.5521,
+            605.0016
+          ],
+          "native_core_box": [
+            40,
+            2199,
+            1373,
+            2322
+          ],
+          "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+          "root": {
+            "id": "g05__root",
+            "kind": "row",
+            "role": "Centered text link offering an alternative path to find an existing account",
+            "style": {
+              "paddingTop": 26.0,
+              "backgroundColor": "#ffffff",
+              "alignItems": "flex-start",
+              "justifyContent": "center",
+              "flexWrap": "nowrap",
+              "width": 375,
+              "height": 80.04790000000003
+            },
+            "children": [
+              {
+                "id": "g05__g05_find_link",
+                "kind": "button",
+                "role": "Centered text link to find an existing account",
+                "layout": "row",
+                "action": "find_my_account",
+                "style": {
+                  "alignItems": "center",
+                  "justifyContent": "center",
+                  "flexWrap": "nowrap"
+                },
+                "children": [
+                  {
+                    "id": "g05__g05_find_label",
+                    "kind": "text",
+                    "role": "Find my account link label",
+                    "text": "Find my account",
+                    "style": {
+                      "fontSize": 18,
+                      "lineHeight": 22,
+                      "color": "#0029d8",
+                      "textAlign": "center",
+                      "fontWeight": "600"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "component": "G05AccountRecovery",
+          "role": "Centered text link offering an alternative path to find an existing account"
+        }
+      ],
+      "topology": {
+        "flow": {
+          "kind": "column",
+          "core_box": [
+            10.4167,
+            6.2532,
+            357.5521,
+            605.0016
+          ],
+          "children": [
+            {
+              "kind": "group",
+              "id": "g01",
+              "core_box": [
+                10.4167,
+                6.2532,
+                357.5521,
+                46.3782
+              ],
+              "box": [
+                0,
+                0,
+                375,
+                50.416799999999995
+              ]
+            },
+            {
+              "kind": "group",
+              "id": "g02",
+              "core_box": [
+                10.4167,
+                54.4554,
+                357.5521,
+                121.1567
+              ],
+              "box": [
+                0,
+                50.416799999999995,
+                375,
+                131.57875
+              ]
+            },
+            {
+              "kind": "group",
+              "id": "g03",
+              "core_box": [
+                10.4167,
+                142.0008,
+                357.5521,
+                207.6599
+              ],
+              "box": [
+                0,
+                131.57875,
+                375,
+                216.12785
+              ]
+            },
+            {
+              "kind": "group",
+              "id": "g04",
+              "core_box": [
+                10.4167,
+                224.5958,
+                357.5521,
+                275.1429
+              ],
+              "box": [
+                0,
+                216.12785,
+                375,
+                299.1429
+              ]
+            },
+            {
+              "kind": "group",
+              "id": "g05",
+              "core_box": [
+                10.4167,
+                572.9537,
+                357.5521,
+                605.0016
+              ],
+              "box": [
+                0,
+                548.9537,
+                375,
+                629.0016
+              ]
+            }
+          ],
+          "box": [
+            0,
+            0,
+            375,
+            642
+          ]
+        },
+        "layers": [],
+        "review_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "canvas": [
+        375,
+        642
+      ]
+    }
+  }
+}

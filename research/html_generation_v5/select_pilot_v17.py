@@ -1,0 +1,43 @@
+"""Apply the predeclared three-page font-registry pilot gate."""
+from statistics import mean
+from pathlib import Path
+from viewport_v4.common import read, save, sha
+from paper_pipeline_html_v1.generation_summary import compare
+
+
+def select(run, summary, baseline):
+    plan = read(run/'DEVELOPMENT_PLAN.json'); pages = plan['pilot_pages']
+    protocol = read(run/'PROTOCOL.json'); current = read(summary); prior = read(baseline)
+    observed = [r for r in current['rows'] if r['page'] in pages]
+    assert len(observed) == len(pages)*len(protocol['models'])*5
+    success = all(r['render_status'] == 'rendered' for r in observed)
+    result = []
+    for model in protocol['models']:
+        def arm(report, name):
+            return {r['page']: r for r in report['rows'] if r['model'] == model and r['page'] in pages and r['arm'] == name}
+        new = compare(arm(current, 'full'), arm(current, 'direct_groups'))
+        old = compare(arm(prior, 'full'), arm(prior, 'direct_groups'))
+        own = compare(arm(current, 'full'), arm(prior, 'full'))
+        s = new.get('ssim_gray_fullframe_v1', {})
+        relative = s.get('delta', -1) - old['ssim_gray_fullframe_v1']['delta']
+        complete = all(own.get(k, {}).get('n') == len(pages) for k in ('ssim_gray_fullframe_v1', 'lpips_alex_v01', 'character_multiset_f1')) and s.get('n') == len(pages)
+        passed = complete and relative >= -1e-12
+        if complete:
+            passed &= own['ssim_gray_fullframe_v1']['delta'] >= -1e-12
+            passed &= own['lpips_alex_v01']['delta'] <= .003
+            passed &= own['character_multiset_f1']['delta'] >= -.003
+            if model == 'gpt-5.6-luna':
+                passed &= relative >= .003
+        result.append(dict(model=model, full_vs_direct=new, prior_full_vs_direct=old, own_vs_prior=own,
+                           relative_ssim_change=relative, passes=bool(passed)))
+    expand = success and all(r['passes'] for r in result)
+    out = run/'PILOT_SELECTION.json'; assert not out.exists()
+    save(out, dict(expand_same20=expand, all45_rendered=success, pages=pages, by_model=result,
+                   interpretation='Development gate only. No held-out claim; no per-model/page mixture. A failed pilot is retained and not expanded.',
+                   bindings={str(f): sha(f) for f in (run/'DEVELOPMENT_PLAN.json', summary, baseline, Path(__file__).resolve())}))
+    print(dict(expand_same20=expand, all45_rendered=success, models=[(r['model'],r['relative_ssim_change'],r['passes']) for r in result]))
+
+
+if __name__ == '__main__':
+    import sys
+    select(*(Path(p).resolve() for p in sys.argv[1:]))

@@ -1,0 +1,10 @@
+{
+  "pipeline_valid": true,
+  "node_count": 3,
+  "named_components": [
+    "G01Continue"
+  ],
+  "new_model_calls": 0,
+  "fixture": "synthetic, manually authored saved responses",
+  "scope": "frozen mobile validation/composition/compiler, no benchmark generation"
+}

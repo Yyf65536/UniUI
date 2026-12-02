@@ -1,0 +1,21 @@
+{
+  "style": {
+    "paddingLeft": 10.4167,
+    "paddingTop": 8.46795
+  },
+  "nodes": [
+    {
+      "id": "g04_next",
+      "parent": "root",
+      "kind": "button",
+      "layout": "row",
+      "action": "next"
+    },
+    {
+      "id": "g04_next_label",
+      "parent": "g04_next",
+      "kind": "text",
+      "text": "Next"
+    }
+  ]
+}

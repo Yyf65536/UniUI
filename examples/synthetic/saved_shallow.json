@@ -1,0 +1,14 @@
+{
+  "background": {
+    "color": "#ffffff"
+  },
+  "groups": [
+    {
+      "id": "g01",
+      "component": "G01Continue",
+      "role": "Primary continue action",
+      "layout": "row"
+    }
+  ],
+  "schema": "uniui-shallow-v2"
+}

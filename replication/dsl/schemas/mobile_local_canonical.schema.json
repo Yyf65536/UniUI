@@ -1,0 +1,586 @@
+{
+  "type": "object",
+  "properties": {
+    "locals": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "group_id": {
+            "type": "string",
+            "enum": [
+              "g04",
+              "g05"
+            ]
+          },
+          "root": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "required": [
+          "group_id",
+          "root"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "locals"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "kind": {
+          "enum": [
+            "button",
+            "checkbox",
+            "column",
+            "icon",
+            "input",
+            "row",
+            "separator",
+            "text"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "style": {
+          "type": "object",
+          "properties": {
+            "borderBottomWidth": {
+              "type": "number",
+              "minimum": 0
+            },
+            "borderRadius": {
+              "type": "number",
+              "minimum": 0
+            },
+            "borderWidth": {
+              "type": "number",
+              "minimum": 0
+            },
+            "flex": {
+              "type": "number",
+              "minimum": 0
+            },
+            "fontSize": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "gap": {
+              "type": "number",
+              "minimum": 0
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "lineHeight": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "marginBottom": {
+              "type": "number",
+              "minimum": 0
+            },
+            "marginLeft": {
+              "type": "number",
+              "minimum": 0
+            },
+            "marginRight": {
+              "type": "number",
+              "minimum": 0
+            },
+            "marginTop": {
+              "type": "number",
+              "minimum": 0
+            },
+            "maxWidth": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                }
+              ]
+            },
+            "minHeight": {
+              "type": "number",
+              "minimum": 0
+            },
+            "minWidth": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                }
+              ]
+            },
+            "padding": {
+              "type": "number",
+              "minimum": 0
+            },
+            "paddingBottom": {
+              "type": "number",
+              "minimum": 0
+            },
+            "paddingLeft": {
+              "type": "number",
+              "minimum": 0
+            },
+            "paddingRight": {
+              "type": "number",
+              "minimum": 0
+            },
+            "paddingTop": {
+              "type": "number",
+              "minimum": 0
+            },
+            "width": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                }
+              ]
+            },
+            "backgroundColor": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "borderBottomColor": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "borderColor": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "alignItems": {
+              "enum": [
+                "center",
+                "flex-end",
+                "flex-start",
+                "stretch"
+              ]
+            },
+            "alignSelf": {
+              "enum": [
+                "center",
+                "flex-end",
+                "flex-start",
+                "stretch"
+              ]
+            },
+            "justifyContent": {
+              "enum": [
+                "center",
+                "flex-end",
+                "flex-start",
+                "space-around",
+                "space-between"
+              ]
+            },
+            "textAlign": {
+              "enum": [
+                "center",
+                "left",
+                "right"
+              ]
+            },
+            "fontWeight": {
+              "enum": [
+                "100",
+                "200",
+                "300",
+                "400",
+                "500",
+                "600",
+                "700",
+                "800",
+                "900",
+                "bold",
+                "normal"
+              ]
+            },
+            "textDecorationLine": {
+              "enum": [
+                "none",
+                "underline"
+              ]
+            },
+            "flexWrap": {
+              "enum": [
+                "nowrap",
+                "wrap"
+              ]
+            },
+            "fontFamily": {
+              "enum": [
+                "monospace",
+                "serif",
+                "system"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "icon": {
+          "enum": [
+            "add",
+            "arrow-back",
+            "arrow-drop-down",
+            "check",
+            "chevron-left",
+            "close",
+            "info-outline",
+            "person-outline",
+            "search"
+          ]
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        },
+        "placeholderColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "action": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,60}$"
+        },
+        "disabled": {
+          "type": "boolean"
+        },
+        "checked": {
+          "type": "boolean"
+        },
+        "secureTextEntry": {
+          "type": "boolean"
+        },
+        "keyboardType": {
+          "enum": [
+            "default",
+            "phone-pad",
+            "numeric",
+            "email-address"
+          ]
+        },
+        "layout": {
+          "enum": [
+            "row",
+            "column"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "role"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "button"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "checked": false,
+              "icon": false,
+              "keyboardType": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "children",
+              "layout"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "checkbox"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "icon": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "column"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "disabled": false,
+              "icon": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "children"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "icon"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "disabled": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "maxItems": 0
+              }
+            },
+            "required": [
+              "icon"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "input"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "icon": false,
+              "layout": false,
+              "text": false,
+              "children": {
+                "maxItems": 0
+              },
+              "style": {
+                "required": [
+                  "fontSize",
+                  "lineHeight",
+                  "color"
+                ]
+              }
+            },
+            "required": [
+              "style"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "row"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "disabled": false,
+              "icon": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "children"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "separator"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "disabled": false,
+              "icon": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "text": false,
+              "value": false,
+              "children": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "text"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "action": false,
+              "checked": false,
+              "disabled": false,
+              "icon": false,
+              "keyboardType": false,
+              "layout": false,
+              "placeholder": false,
+              "placeholderColor": false,
+              "secureTextEntry": false,
+              "value": false,
+              "children": {
+                "maxItems": 0
+              },
+              "style": {
+                "required": [
+                  "fontSize",
+                  "lineHeight",
+                  "color"
+                ]
+              }
+            },
+            "required": [
+              "style",
+              "text"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

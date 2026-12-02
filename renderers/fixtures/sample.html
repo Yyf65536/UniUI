@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UniUI HTML renderer smoke test</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #eef2ff;
+        color: #172554;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      main {
+        width: 330px;
+        padding: 28px;
+        border-radius: 24px;
+        background: white;
+        box-shadow: 0 18px 45px rgba(30, 64, 175, 0.16);
+      }
+      p { color: #475569; line-height: 1.5; }
+      span {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        color: white;
+        background: #2563eb;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>UniUI</h1>
+      <p>HTML automated rendering is ready.</p>
+      <span>Smoke test</span>
+    </main>
+  </body>
+</html>

@@ -1,167 +1,63 @@
-# UniUI
+# UniUI — TSE revision replication package
 
-UniUI is a research prototype for multi-platform UI code generation from screenshots. It follows the pipeline described in the paper:
+This release accompanies the revised UniUI study: 484 HTML pages, 228 mobile screens rendered through RN-Web, and a separate 60-design backend study. The paper's model identifier is **deepseek-v4.1-flash-1017**. Recorded aliases and missing settings remain unchanged in the saved observations.
 
-1. Visual analysis: use UI element detection and functional grouping results as perception inputs.
-2. DSL synthesis: generate a shallow page-level DSL, generate local DSL children for complex groups, then merge them into one semantic-aware DSL.
-3. Code generation: translate the unified DSL to Web, React Native, Flutter, or ArkTS.
-4. Visual feedback: render generated code, compare screenshots in an isolated defect-report conversation, then repair code from that report.
-5. Evaluation: compute visual and structural metrics without storing benchmark outputs in this repository.
+The package supports offline reconstruction of the reported comparisons and a complete synthetic screenshot → perception → saved DSL response → validation → compiled interface → render → score example. It includes the actual experimental source snapshots, prompt builders, schemas, semantic validators, feedback code, measurements, and backend adapters. No model calls are needed for the commands below.
 
-This directory is an open-source cleanup of the original experimental code. It intentionally excludes datasets, generated results, logs, notebooks, API keys, and local environment artifacts.
+## Reproduce saved results
 
-```text
-Screenshot + grouping/UIED outputs
-        |
-        v
-Shallow DSL -> Local DSLs -> Unified semantic-aware DSL
-        |
-        v
-Target code generation: HTML / React Native / Flutter / ArkTS
-        |
-        v
-Render screenshot -> isolated defect report -> code repair
-        |
-        v
-Evaluation scripts
+Use Python 3.12 from a fresh checkout:
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python replication/saved/analyze_saved.py
+python scripts/check_dsl.py
+python scripts/build_result_tables.py
+python scripts/build_result_tables.py --check
+python scripts/rebuild_measurements.py
+python scripts/worked_example.py
+python scripts/compile_targets.py outputs/example/unified-dsl.json --output outputs/targets
 ```
 
-## Directory Layout
+Expected: **112/112 primary paired comparisons**, **42/42 DSL probes**, nine generated LaTeX files, and 5,084 per-page measurement rows in `replication/tables/per_page.csv`. The additional RN-Web comparator uses 134 common image renders / 133 text measurements. The backend script verifies 21 primary/ablation metric summaries plus the native six-arm intersection, execution denominators, and failures against `frozen_mobile60.json`.
 
-```text
-UniUI-open-source/
-  configs/                 Example configuration files
-  examples/                Minimal sample manifest format
-  preprocessing/           Notes for external grouping/UIED preprocessing
-  prompts/                 All prompts used by each pipeline stage
-  renderers/               Renderer helper scripts and integration notes
-  scripts/                 Standalone scoring/evaluation scripts
-  src/uniui/               Main pipeline and reusable utilities
+The 112 comparisons are four comparators × 14 metrics × two domains. HTML uses the common-five-condition render set with metric-specific finite denominators; mobile uses comparator-specific paired finite sets. Failure scores remain missing. Success denominators remain 484, 228, or 60 as appropriate. See [measurements and limitations](docs/MEASUREMENTS.md).
+
+## Render and score the worked example
+
+Install Node 22, then the locked renderer packages and Chromium:
+
+```sh
+npm ci
+npm ci --prefix renderers/expo-runner
+npx playwright install chromium
+python scripts/worked_example.py --render
 ```
 
-## Important Notes
+The 320×160 synthetic source contains a blue `Continue` button. Its hand-authored perception and saved response files live in `examples/synthetic/`. The script runs the released frozen mobile contracts, composes `uniui-viewport-v4`, and invokes the deterministic RN compiler before rendering. It writes `outputs/example/{source.png,unified-dsl.json,GeneratedScreen.tsx,validation.json,scores.json}` and `rn/GeneratedScreen.png`.
 
-- The current release is organized for clarity first; it is not guaranteed to run end-to-end without connecting your own detection/grouping tools, renderers, datasets, and model credentials.
-- Pipeline code never embeds full prompts. Prompts are loaded from `prompts/` by file path.
-- Model credentials and endpoints are not included. Users should obtain their own `base_url` and API key. The code supports GPT-style models through the OpenAI SDK and Qwen models through the DashScope SDK.
-- Result directories are ignored by `.gitignore`. Keep benchmark outputs outside the repository or under ignored folders.
-- React Native rendering is designed around Expo. Expo makes React Native suitable for CLI workflows: generated TSX can be copied into a starter project, compiled, rendered through Expo Web, and screenshotted automatically for feedback and scoring.
-- The renderers only produce screenshots. They do not export component trees or DOM metadata. Visual feedback uses an isolated image-comparison call whose defect report is then inserted into the main code-repair context.
-- See `REPRODUCIBILITY.md` for the artifact scope and reproduction notes.
+Expected exact structural output: `pipeline_valid=true`, `node_count=3`, `named_components=["G01Continue"]`, and an `onAction("continue")` callback. Pixel scores depend on fonts, browser, and OS; [the example guide](docs/EXAMPLE.md) records the verified environment and observed scores. This fixture replays manually authored responses; it is not a fresh model-generation experiment or a benchmark sample.
 
-## Preprocessing
+## Find the research artifacts
 
-UniUI starts after visual analysis. First run the grouping/UIED preprocessing tool to obtain functional grouping results and atomic element detection results, then pass those files to the pipeline.
+| Location | Contents |
+| --- | --- |
+| `replication/saved/` | Normalized per-page scores, request accounting, configuration, source/method bindings, deterministic 112-comparison analysis |
+| `replication/dsl/` | Recorded prompts, concrete native/wire/canonical schemas, examples, field inventory, 42 contract probes |
+| `research/`, `src/` | First-party frozen implementation and imported source dependencies; see `replication/source_inventory.json` |
+| `archive/arkts60/`, `backends/` | Recorded ArkUI adapter/analysis and portable compiler extraction |
+| `renderers/` | HTML, RN-Web and Flutter Web helpers with locked runner manifests |
+| `replication/tables/` | Rebuilt manuscript LaTeX tables, CSV measurements, external-baseline and backend summaries |
+| `configs/`, `docs/PROMPTS.md` | Method/configuration inventory and source locations for all baselines |
 
-The datasets/tools used by the paper come from:
+[Input acquisition and preparation](docs/INPUTS.md) describes Design2Code, GUIGroup/LDT, the separately collected mobile stratum, hash checks, cropping, and preprocessing. [Backend setup](docs/BACKENDS.md) gives HTML, RN-Web, Flutter and ArkTS commands. [New runs](docs/NEW_RUNS.md) explains the reusable generation API and external prerequisites.
 
-- Design2Code for Web screenshots/source HTML.
-- The grouping/UIED preprocessing artifact distributed separately at:
+## Scope
 
-```text
-https://figshare.com/s/1bae19e8622feba74445
-```
+The original June prototype and GPT/Qwen-centric examples were superseded; they remain in Git history at `b522a8e`. This revision uses the frozen study sources, not the former generic pipeline as a substitute for the experiments. Historical study coordinators reference their original run trees and execution windows; they are audit sources rather than portable batch launchers. The supported offline commands above do not depend on those trees.
 
-See `preprocessing/README.md` for the expected output layout and the generic `scripts/run_grouping.py` wrapper.
+Benchmark images, upstream model weights/templates, credentials, transport logs, participant responses, and manuscript working files are not redistributed. The mobile cohort is not fully downloadable from this repository; exact fresh generation requires authorized source access and a reader-supplied model/platform environment. Historical runtime identity and immutable provider model weights are not established. Current renderer checks do not establish a fresh reproduction of all benchmark endpoints, native equivalence, or general responsive behavior.
 
-## Expected Inputs
-
-For each sample, UniUI expects paths to:
-
-- `screenshot`: the original UI screenshot.
-- `grouping_json`: functional group metadata, for example from GUIGroup.
-- `grouping_image`: screenshot with group annotations.
-- `uied_json`: atomic UI element detection metadata.
-- `uied_image`: screenshot with atomic detection annotations.
-
-The exact detector format can vary. The current code keeps normalization points explicit so adapters can be added without changing prompt or generation logic.
-
-## Models
-
-The paper evaluates a GPT-family model and a Qwen-family model. This release keeps the model layer configurable:
-
-- model names containing `qwen` use the DashScope SDK,
-- model names containing `claude` use the Anthropic SDK,
-- all other model names use the OpenAI SDK.
-
-Set `model.provider: auto` in the config to use this name-based routing. Users should provide their own keys/endpoints either through config fields or environment variables:
-
-```bash
-# GPT-style models
-set OPENAI_API_KEY=...
-set OPENAI_BASE_URL=...
-
-# Qwen models through DashScope
-set DASHSCOPE_API_KEY=...
-set DASHSCOPE_BASE_URL=...
-```
-
-Example configs are provided in `configs/gpt_example.yaml` and `configs/qwen_example.yaml`.
-
-## Typical Flow
-
-Install the package in editable mode from this directory, or set `PYTHONPATH=src`:
-
-```bash
-pip install -e .
-```
-
-```bash
-python -m uniui.pipeline \
-  --config configs/default.yaml \
-  --sample-id 0 \
-  --target react_native \
-  --screenshot data/screenshots/0.png \
-  --grouping-json data/grouping/0_function.json \
-  --grouping-image data/grouping/0.png \
-  --uied-json data/uied/0.json \
-  --uied-image data/uied/0.png
-```
-
-The command above documents the intended flow. Before running it in a fresh environment, connect the configured input paths, renderer command, model backend, and package dependencies. See `examples/sample_manifest.json` for the expected sample-level paths.
-
-## Web/HTML Rendering
-
-The Web target is parallel to the mobile targets: use `--target html`, the `prompts/codegen/html_tailwind.md` prompt, and the HTML renderer to capture generated pages with Playwright.
-
-```bash
-npm install
-node renderers/html-render.js outputs/0/final.html \
-  --output-dir outputs/0/render \
-  --width 1280 \
-  --height 960
-```
-
-## React Native Rendering
-
-Create an Expo starter project yourself and make its root screen render `components/generated/GeneratedComponent`. UniUI's renderer overwrites that generated component file for each sample and captures the Expo Web output with Playwright:
-
-```bash
-npm install
-node renderers/expo-render.js outputs/0/final.tsx \
-  --expo-dir path/to/your-expo-project \
-  --output-dir outputs/0/render \
-  --device iphone
-```
-
-See `renderers/README.md` for the command template used by the pipeline.
-
-## Evaluation
-
-Visual metrics:
-
-```bash
-python scripts/evaluate_visual.py --input-dir path/to/source_images --output-dir path/to/generated --result-name final.png --csv evaluation.csv
-```
-
-HTML code/structural metrics:
-
-```bash
-python scripts/evaluate_html.py \
-  --source-html-root path/to/source_html \
-  --generated-html-root path/to/generated_html \
-  --output-csv html_metrics.csv \
-  --ignore-struct-tags
-```
-
-Both scripts write only new CSV summaries and do not include any existing result files.
+See [release verification](docs/VERIFICATION.md), [artifact review](docs/RELEASE_REVIEW.md), [third-party notices](THIRD_PARTY.md), and [reproducibility scope](REPRODUCIBILITY.md). Project-authored code and synthetic fixtures are distributed under [MIT](LICENSE); upstream assets retain their own terms.

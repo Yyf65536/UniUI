@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering\small
+\caption{All 14 HTML metrics in the 18 November snapshot. Column abbreviations are defined in the text; success is reported separately.}
+\label{tab:html_all}
+\begin{tabular}{lrrrrrr}
+\toprule
+Metric & n & Image & Raw & Raw+FB & No-FB & Full \\
+\midrule
+Gray SSIM $\uparrow$ & 441 & 0.820430 & 0.846401 & 0.858324 & 0.875609 & 0.884042 \\
+RGB SSIM $\uparrow$ & 441 & 0.817833 & 0.844326 & 0.855812 & 0.876827 & 0.885030 \\
+Character F1 $\uparrow$ & 439 & 0.977853 & 0.980046 & 0.987118 & 0.982728 & 0.982012 \\
+Exact-line F1 $\uparrow$ & 439 & 0.631107 & 0.660987 & 0.745373 & 0.731717 & 0.737367 \\
+Soft-line F1 $\uparrow$ & 439 & 0.869439 & 0.880481 & 0.933675 & 0.915091 & 0.920754 \\
+Text-box IoU $\uparrow$ & 439 & 0.272622 & 0.511893 & 0.640961 & 0.635857 & 0.694029 \\
+Center distance $\downarrow$ & 438 & 0.020227 & 0.010502 & 0.005525 & 0.006297 & 0.003623 \\
+LPIPS $\downarrow$ & 441 & 0.224743 & 0.156024 & 0.115008 & 0.101743 & 0.080964 \\
+MS-SSIM $\uparrow$ & 441 & 0.739727 & 0.810188 & 0.845722 & 0.864240 & 0.884685 \\
+MAE $\downarrow$ & 441 & 0.054138 & 0.043892 & 0.038739 & 0.029557 & 0.026109 \\
+RMSE $\downarrow$ & 441 & 0.168913 & 0.147585 & 0.137096 & 0.128540 & 0.120082 \\
+PSNR (dB) $\uparrow$ & 441 & 16.036869 & 17.156289 & 17.685321 & 18.396780 & 18.926504 \\
+CIEDE2000 mean $\downarrow$ & 441 & 4.669288 & 3.791845 & 3.354707 & 2.461922 & 2.159031 \\
+CIEDE2000 p95 $\downarrow$ & 441 & 28.701087 & 20.986461 & 17.811391 & 14.599541 & 11.119543 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,103 @@
+\begin{table*}[t]
+\centering\small
+\caption{All 14 mobile metrics: Image-only versus Full, paired on the stated finite n. Delta is Full minus comparator; lower is preferable for distance/error measures.}
+\label{tab:mobile_all_image_only}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & n & Comparator & Full & Delta \\
+\midrule
+Gray SSIM $\uparrow$ & 136 & 0.650364 & 0.742826 & +0.092463 \\
+RGB SSIM $\uparrow$ & 136 & 0.660006 & 0.751200 & +0.091193 \\
+Character F1 $\uparrow$ & 135 & 0.900685 & 0.908967 & +0.008283 \\
+Exact-line F1 $\uparrow$ & 135 & 0.541930 & 0.569461 & +0.027531 \\
+Soft-line F1 $\uparrow$ & 135 & 0.748739 & 0.769482 & +0.020742 \\
+Text-box IoU $\uparrow$ & 135 & 0.155984 & 0.504787 & +0.348803 \\
+Center distance $\downarrow$ & 135 & 0.042615 & 0.010588 & -0.032027 \\
+LPIPS $\downarrow$ & 136 & 0.441437 & 0.223399 & -0.218038 \\
+MS-SSIM $\uparrow$ & 136 & 0.465360 & 0.716808 & +0.251448 \\
+MAE $\downarrow$ & 136 & 0.088796 & 0.054275 & -0.034521 \\
+RMSE $\downarrow$ & 136 & 0.206208 & 0.154379 & -0.051829 \\
+PSNR (dB) $\uparrow$ & 136 & 14.256562 & 16.843244 & +2.586682 \\
+CIEDE2000 mean $\downarrow$ & 136 & 7.889873 & 4.775105 & -3.114768 \\
+CIEDE2000 p95 $\downarrow$ & 136 & 39.429929 & 27.749958 & -11.679971 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{All 14 mobile metrics: Raw perception versus Full, paired on the stated finite n. Delta is Full minus comparator; lower is preferable for distance/error measures.}
+\label{tab:mobile_all_raw_perception}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & n & Comparator & Full & Delta \\
+\midrule
+Gray SSIM $\uparrow$ & 146 & 0.664657 & 0.749087 & +0.084430 \\
+RGB SSIM $\uparrow$ & 146 & 0.673695 & 0.756873 & +0.083177 \\
+Character F1 $\uparrow$ & 145 & 0.907235 & 0.903165 & -0.004070 \\
+Exact-line F1 $\uparrow$ & 145 & 0.570577 & 0.577169 & +0.006593 \\
+Soft-line F1 $\uparrow$ & 145 & 0.769151 & 0.772900 & +0.003748 \\
+Text-box IoU $\uparrow$ & 145 & 0.201912 & 0.516566 & +0.314654 \\
+Center distance $\downarrow$ & 145 & 0.034560 & 0.010542 & -0.024018 \\
+LPIPS $\downarrow$ & 146 & 0.395827 & 0.215302 & -0.180525 \\
+MS-SSIM $\uparrow$ & 146 & 0.508553 & 0.729439 & +0.220885 \\
+MAE $\downarrow$ & 146 & 0.080989 & 0.053156 & -0.027833 \\
+RMSE $\downarrow$ & 146 & 0.193007 & 0.152043 & -0.040964 \\
+PSNR (dB) $\uparrow$ & 146 & 14.830522 & 16.926309 & +2.095787 \\
+CIEDE2000 mean $\downarrow$ & 146 & 7.129983 & 4.628427 & -2.501556 \\
+CIEDE2000 p95 $\downarrow$ & 146 & 36.506917 & 27.067320 & -9.439597 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{All 14 mobile metrics: Raw perception + feedback versus Full, paired on the stated finite n. Delta is Full minus comparator; lower is preferable for distance/error measures.}
+\label{tab:mobile_all_raw_perception_budget}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & n & Comparator & Full & Delta \\
+\midrule
+Gray SSIM $\uparrow$ & 146 & 0.675374 & 0.749087 & +0.073713 \\
+RGB SSIM $\uparrow$ & 146 & 0.683657 & 0.756873 & +0.073216 \\
+Character F1 $\uparrow$ & 145 & 0.914373 & 0.903165 & -0.011208 \\
+Exact-line F1 $\uparrow$ & 145 & 0.596097 & 0.577169 & -0.018928 \\
+Soft-line F1 $\uparrow$ & 145 & 0.792220 & 0.772900 & -0.019320 \\
+Text-box IoU $\uparrow$ & 145 & 0.296084 & 0.516566 & +0.220482 \\
+Center distance $\downarrow$ & 145 & 0.023384 & 0.010542 & -0.012842 \\
+LPIPS $\downarrow$ & 146 & 0.339699 & 0.215302 & -0.124397 \\
+MS-SSIM $\uparrow$ & 146 & 0.555215 & 0.729439 & +0.174224 \\
+MAE $\downarrow$ & 146 & 0.077780 & 0.053156 & -0.024624 \\
+RMSE $\downarrow$ & 146 & 0.186352 & 0.152043 & -0.034309 \\
+PSNR (dB) $\uparrow$ & 146 & 15.192049 & 16.926309 & +1.734259 \\
+CIEDE2000 mean $\downarrow$ & 146 & 6.850452 & 4.628427 & -2.222024 \\
+CIEDE2000 p95 $\downarrow$ & 146 & 34.747183 & 27.067320 & -7.679863 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{All 14 mobile metrics: Structured, no visual feedback versus Full, paired on the stated finite n. Delta is Full minus comparator; lower is preferable for distance/error measures.}
+\label{tab:mobile_all_no_visual_feedback}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & n & Comparator & Full & Delta \\
+\midrule
+Gray SSIM $\uparrow$ & 214 & 0.750202 & 0.756987 & +0.006786 \\
+RGB SSIM $\uparrow$ & 214 & 0.757938 & 0.764382 & +0.006444 \\
+Character F1 $\uparrow$ & 213 & 0.910264 & 0.908985 & -0.001279 \\
+Exact-line F1 $\uparrow$ & 213 & 0.594721 & 0.592833 & -0.001888 \\
+Soft-line F1 $\uparrow$ & 213 & 0.790173 & 0.786284 & -0.003889 \\
+Text-box IoU $\uparrow$ & 213 & 0.490351 & 0.528558 & +0.038207 \\
+Center distance $\downarrow$ & 213 & 0.011422 & 0.010044 & -0.001378 \\
+LPIPS $\downarrow$ & 214 & 0.217316 & 0.209461 & -0.007855 \\
+MS-SSIM $\uparrow$ & 214 & 0.723379 & 0.736927 & +0.013548 \\
+MAE $\downarrow$ & 214 & 0.054077 & 0.051841 & -0.002236 \\
+RMSE $\downarrow$ & 214 & 0.153838 & 0.149882 & -0.003956 \\
+PSNR (dB) $\uparrow$ & 214 & 16.872785 & 17.118813 & +0.246029 \\
+CIEDE2000 mean $\downarrow$ & 214 & 4.704409 & 4.517517 & -0.186892 \\
+CIEDE2000 p95 $\downarrow$ & 214 & 27.119828 & 26.164685 & -0.955144 \\
+\bottomrule
+\end{tabular}
+\end{table*}

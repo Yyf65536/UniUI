@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-05T06:52:06.273888+00:00",
+  "requested_model": "deepseek-v4.1-flash",
+  "user_confirmation": "deepseek目前实际使用的模型是v4.1-flash。今后就用这个吧",
+  "accepted_reported_names": [
+    "deepseek-v4.1-flash",
+    "deepseek/deepseek-flash",
+    "deepseek-flash"
+  ],
+  "identity_evidence": "user confirmed actual version; exact response name retained, not independently provider-verified",
+  "official_credential_to_gateway": false,
+  "legacy_transport_source": "$EXPERIMENT_REPO/research/viewport_v5/client_json.py",
+  "legacy_transport_sha256": "097e257b1be32a8c95d0358b0c8b282d29031d07a89ea8b98d944a3abaddaf52",
+  "scope": "Continue existing fixed six-page bounded validation. No additional cohort or cap increase."
+}

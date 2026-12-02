@@ -1,0 +1,17 @@
+name: Offline replication
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  saved-results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python replication/saved/analyze_saved.py
+      - run: python scripts/check_dsl.py
+      - run: python scripts/build_result_tables.py --check
+      - run: python scripts/rebuild_measurements.py
+      - run: python scripts/worked_example.py
+      - run: python scripts/compile_targets.py outputs/example/unified-dsl.json --output outputs/targets

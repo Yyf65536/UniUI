@@ -1,0 +1,70 @@
+{
+  "origin": "Hand-authored synthetic fixture, no detector or model was invoked",
+  "preflight": {
+    "canvas": [
+      320,
+      160
+    ],
+    "groups": [
+      {
+        "id": "g01",
+        "name": "Continue action",
+        "description": "Synthetic blue button",
+        "box": [
+          0,
+          0,
+          320,
+          160
+        ],
+        "core_box": [
+          24,
+          48,
+          296,
+          112
+        ],
+        "native_box": [
+          0,
+          0,
+          320,
+          160
+        ]
+      }
+    ],
+    "topology": {
+      "flow": {
+        "kind": "group",
+        "id": "g01",
+        "box": [
+          0,
+          0,
+          320,
+          160
+        ]
+      },
+      "layers": []
+    },
+    "valid": true
+  },
+  "ocr": [
+    {
+      "text": "Continue",
+      "box": [
+        115,
+        68,
+        205,
+        92
+      ]
+    }
+  ],
+  "uied": [
+    {
+      "kind": "button",
+      "box": [
+        24,
+        48,
+        296,
+        112
+      ]
+    }
+  ]
+}

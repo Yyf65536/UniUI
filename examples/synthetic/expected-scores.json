@@ -1,0 +1,6 @@
+{
+  "ssim_rgb_fullframe_v1": 0.9893452754956478,
+  "mae_rgb_01": 0.0030240247140522875,
+  "rmse_rgb_01": 0.040601732436227604,
+  "scope": "synthetic pixel demonstration; not the 14-metric paper measurement harness"
+}

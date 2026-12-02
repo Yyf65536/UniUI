@@ -18,7 +18,8 @@ authors:
     given-names: Xin
   - family-names: Bao
     given-names: Lingfeng
-date-released: "2026-07-01"
+date-released: "2026-12-02"
 repository-code: "https://github.com/Yyf65536/UniUI"
 license: MIT
 abstract: "UniUI is a semantic-aware DSL pipeline for multi-platform UI code generation from screenshots."
+version: "tse-revision-2026-12-02"

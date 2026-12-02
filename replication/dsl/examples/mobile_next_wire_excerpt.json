@@ -1,0 +1,50 @@
+{
+  "groups": {
+    "g04": {
+      "style": {
+        "paddingBottom": 24.0,
+        "paddingLeft": 10.4167,
+        "paddingRight": 17.4479,
+        "paddingTop": 8.46795,
+        "backgroundColor": "#ffffff",
+        "alignItems": "center",
+        "justifyContent": "flex-start",
+        "flexWrap": "nowrap"
+      },
+      "nodes": [
+        {
+          "id": "g04_next",
+          "parent": "root",
+          "kind": "button",
+          "role": "Primary blue Next button submitting the name and advancing",
+          "layout": "row",
+          "action": "next",
+          "disabled": null,
+          "style": {
+            "borderRadius": 25.5,
+            "height": 50.5471,
+            "width": "100%",
+            "backgroundColor": "#0040dc",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "flexWrap": "nowrap"
+          }
+        },
+        {
+          "id": "g04_next_label",
+          "parent": "g04_next",
+          "kind": "text",
+          "role": "Next button label",
+          "text": "Next",
+          "style": {
+            "fontSize": 20,
+            "lineHeight": 24,
+            "color": "#ffffff",
+            "textAlign": "center",
+            "fontWeight": "600"
+          }
+        }
+      ]
+    }
+  }
+}

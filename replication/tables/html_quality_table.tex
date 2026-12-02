@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\caption{HTML generation quality and render success. Success uses all 484 planned pages; image means use the same 441 jointly successful pages. Arrows indicate preferred direction.}
+\label{tab:html_quality}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & Rendered & Success (\%) & Gray SSIM $\uparrow$ & RGB SSIM $\uparrow$ & LPIPS $\downarrow$ \\
+\midrule
+Image-only & 461/484 & 95.25 & 0.820430 & 0.817833 & 0.224743 \\
+Raw perception & 478/484 & 98.76 & 0.846401 & 0.844326 & 0.156024 \\
+Raw perception + feedback & 475/484 & 98.14 & 0.858324 & 0.855812 & 0.115008 \\
+Structured, no visual feedback & 468/484 & 96.69 & 0.875609 & 0.876827 & 0.101743 \\
+UniUI full & 467/484 & 96.49 & 0.884042 & 0.885030 & 0.080964 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-02",
+  "models": {
+    "html": {
+      "deepseek-v4.1-flash-1017": 3456,
+      "null": 46,
+      "deepseek-flash": 4446
+    },
+    "mobile": {
+      "deepseek-flash": 2795
+    }
+  },
+  "request_fields": {
+    "html": {
+      "reasoning_effort": {
+        "low": 7948
+      },
+      "sdk_retries": {
+        "0": 7948
+      },
+      "temperature": {
+        "not_recorded": 7948
+      },
+      "top_p": {
+        "not_recorded": 7948
+      },
+      "seed": {
+        "not_recorded": 7948
+      }
+    },
+    "mobile": {
+      "reasoning_effort": {
+        "low": 2795
+      },
+      "sdk_retries": {
+        "0": 2795
+      },
+      "temperature": {
+        "not_recorded": 2795
+      },
+      "top_p": {
+        "not_recorded": 2795
+      },
+      "seed": {
+        "not_recorded": 2795
+      }
+    }
+  },
+  "browser_versions": {
+    "html": {
+      "153.0.8010.12": 2348
+    },
+    "mobile": {
+      "153.0.8010.12": 877
+    }
+  },
+  "html_plan": {
+    "version": "html484-v1",
+    "method": "Reuse original full/controls functions and HTML renderer, compiler, typography, source coverage and feedback. New adapters only for data parsing, bounded transient classifier, failure accounting and finite job orchestration.",
+    "transport": "At most3 physical transient attempts per logical output-length tier; identical wire hash; structural correction separate. Preserve all failures and unknown usage/fees. Refusal closes that task without rephrasing; independent pages continue. Funding, permission, model mismatch or unsupported provider limits stop whole queue.",
+    "main_arms": [
+      "image_only",
+      "raw_perception",
+      "raw_perception_budget",
+      "no_visual_feedback",
+      "full"
+    ],
+    "budget_interpretation": "Conservative global cap from source normalized group count; downstream2N cap unchanged. Shallow planning extra, actual tokens and costs not equated. Length escalation only on observed output-length terminal, unchanged prompt at every tier."
+  },
+  "mobile_protocol": {
+    "method_version": "mobile_feedback_v17",
+    "arms_definition": {
+      "full": "Exact frozen v17 grouped hierarchical DSL, strict compiler and transaction feedback",
+      "image_only": "Same archived baseline prompt: screenshot-only direct RN, one initial call without structural correction",
+      "raw_perception": "Same archived baseline prompt: screenshot and complete original OCR/UIED, one initial direct RN call",
+      "raw_perception_budget": "Same historical ceiling 2*(ceil(groups/12)+ceil(groups/3)); latest renderable visual iteration, no metric selection; not equal actual cost",
+      "no_visual_feedback": "Same initial grouped DSL and source adaptation, no visual feedback",
+      "previous_feedback": "Engineering checkpoint; not a separate formal ablation",
+      "feedback_v10": "Engineering checkpoint; not a separate formal ablation"
+    },
+    "constraints": "No frozen code/schema/metric relaxation, no content removal, no quality rerolls. 1 structural correction per DSL stage. Direct initial no structural correction as prior85. Explicit output length uses unchanged ladder; provider stops stop all.",
+    "first_success": "Report initial DSL stages without structural correction separately from source failure, rendering and geometry. Per-physical retry/length counts available from ledger.",
+    "length_ladders": {
+      "gpt-5.6-luna": [
+        16384,
+        32768,
+        65536,
+        128000
+      ],
+      "glm-5.3-flash": [
+        16384,
+        32768,
+        65536
+      ],
+      "deepseek-v4.1-flash": [
+        32768,
+        65536,
+        131072,
+        262144,
+        393216
+      ]
+    },
+    "retryable_empty_terminal_max_physical_attempts": 3
+  },
+  "freeze_files": {
+    "html_plan": "61ed027745c7a6b615b96e7cca7e0eecb63a2172b5274a17acae2f06a9d4a93a",
+    "mobile_protocol": "66fb8bd3bada7f1582180aee84a4d4c270c8e03015afd171ed3e798a8075ac6d",
+    "mobile_method_freeze": "56c1b38d68f840447332d0792a0cc015dd381a2a20ca5d47218724d23675e0be"
+  },
+  "runtime_limitations": "Browser versions are observed saved capture metadata. Full historical Node/Python/package-lock runtime identity and immutable model weights are not established by these records; current installed versions are not substituted.",
+  "inference_cost_limitations": "Recorded model requests cover 484 HTML pages and 228 mobile screens. Mobile includes the archived controls and structured trajectories used for the first 85 screens. Shared requests are counted once. Cached OCR/UI detection, rendering, and verified monetary charges are outside the request totals."
+}

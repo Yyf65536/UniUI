@@ -1,0 +1,176 @@
+{
+  "raw_wire_valid": true,
+  "raw_wire_errors": [],
+  "normalizations": [],
+  "canonical_valid": true,
+  "source_contract_valid": true,
+  "pipeline_valid": true,
+  "canonical": {
+    "locals": [
+      {
+        "group_id": "g04",
+        "root": {
+          "id": "g04__root",
+          "kind": "row",
+          "role": "Prominent blue Next button spanning the form width that submits the name and advances",
+          "style": {
+            "paddingBottom": 24.0,
+            "paddingLeft": 10.4167,
+            "paddingRight": 17.4479,
+            "paddingTop": 8.46795,
+            "backgroundColor": "#ffffff",
+            "alignItems": "center",
+            "justifyContent": "flex-start",
+            "flexWrap": "nowrap",
+            "width": 375,
+            "height": 83.01505
+          },
+          "children": [
+            {
+              "id": "g04__g04_next",
+              "kind": "button",
+              "role": "Primary blue Next button submitting the name and advancing",
+              "layout": "row",
+              "action": "next",
+              "style": {
+                "borderRadius": 25.5,
+                "height": 50.5471,
+                "width": "100%",
+                "backgroundColor": "#0040dc",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "flexWrap": "nowrap"
+              },
+              "children": [
+                {
+                  "id": "g04__g04_next_label",
+                  "kind": "text",
+                  "role": "Next button label",
+                  "text": "Next",
+                  "style": {
+                    "fontSize": 20,
+                    "lineHeight": 24,
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "fontWeight": "600"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "group_id": "g05",
+        "root": {
+          "id": "g05__root",
+          "kind": "row",
+          "role": "Centered text link offering an alternative path to find an existing account",
+          "style": {
+            "paddingTop": 26.0,
+            "backgroundColor": "#ffffff",
+            "alignItems": "flex-start",
+            "justifyContent": "center",
+            "flexWrap": "nowrap",
+            "width": 375,
+            "height": 80.04790000000003
+          },
+          "children": [
+            {
+              "id": "g05__g05_find_link",
+              "kind": "button",
+              "role": "Centered text link to find an existing account",
+              "layout": "row",
+              "action": "find_my_account",
+              "style": {
+                "alignItems": "center",
+                "justifyContent": "center",
+                "flexWrap": "nowrap"
+              },
+              "children": [
+                {
+                  "id": "g05__g05_find_label",
+                  "kind": "text",
+                  "role": "Find my account link label",
+                  "text": "Find my account",
+                  "style": {
+                    "fontSize": 18,
+                    "lineHeight": 22,
+                    "color": "#0029d8",
+                    "textAlign": "center",
+                    "fontWeight": "600"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "issues": [],
+  "binding": {
+    "transport": "flat-parent-v1",
+    "binding": [
+      {
+        "path": "/groups/g04/children/0",
+        "wire_id": "g04_next",
+        "canonical_id": "g04__g04_next"
+      },
+      {
+        "path": "/groups/g04/children/0/children/0",
+        "wire_id": "g04_next_label",
+        "canonical_id": "g04__g04_next_label"
+      },
+      {
+        "path": "/groups/g05/children/0",
+        "wire_id": "g05_find_link",
+        "canonical_id": "g05__g05_find_link"
+      },
+      {
+        "path": "/groups/g05/children/0/children/0",
+        "wire_id": "g05_find_label",
+        "canonical_id": "g05__g05_find_label"
+      }
+    ],
+    "content_dropped": false,
+    "canonical_constraints_unchanged": true
+  },
+  "root_binding": {
+    "transport": "source-owned-root-v1",
+    "groups": [
+      {
+        "group": "g04",
+        "source_box": [
+          0,
+          216.12785,
+          375,
+          299.1429
+        ],
+        "inserted_host_frame": {
+          "width": 375,
+          "height": 83.01505
+        },
+        "output_fields_removed": []
+      },
+      {
+        "group": "g05",
+        "source_box": [
+          0,
+          548.9537,
+          375,
+          629.0016
+        ],
+        "inserted_host_frame": {
+          "width": 375,
+          "height": 80.04790000000003
+        },
+        "output_fields_removed": []
+      }
+    ],
+    "all_model_nodes_and_supplied_styles_unchanged": true,
+    "outer_ownership_or_geometry_tolerance_changed": false,
+    "old_response_conversion_performed": false
+  },
+  "failure_phase": null
+}

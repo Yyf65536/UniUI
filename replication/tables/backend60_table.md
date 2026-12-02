@@ -1,0 +1,11 @@
+Backend | Metric | n | UniUI | DeclarUI | Direct
+--- | --- | ---: | ---: | ---: | ---:
+RN-Web | ssim_rgb_fullframe_v1 | 36 | 0.750088 | 0.648401 | 0.647963
+RN-Web | lpips_alex_v01 | 36 | 0.229137 | 0.426491 | 0.452309
+RN-Web | text_box_iou_coverage | 35 | 0.525812 | 0.187774 | 0.152086
+Flutter | ssim_rgb_fullframe_v1 | 53 | 0.759990 | 0.661242 | 0.667064
+Flutter | lpips_alex_v01 | 53 | 0.231453 | 0.421412 | 0.411844
+Flutter | text_box_iou_coverage | 52 | 0.519265 | 0.188919 | 0.194948
+ArkTS | ssim_rgb_fullframe_v1 | 52 | 0.753829 | 0.665406 | 0.650884
+ArkTS | lpips_alex_v01 | 52 | 0.234372 | 0.417149 | 0.429789
+ArkTS | text_box_iou_coverage | 51 | 0.528309 | 0.223051 | 0.186366

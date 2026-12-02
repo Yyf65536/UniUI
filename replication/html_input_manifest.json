@@ -1,0 +1,3874 @@
+[
+  {
+    "page": "2",
+    "reference_sha256": "c01b69b05bdeb19081b8568db13c80afc834b4f1aec0d1b9ea66fd6f01230663",
+    "canvas": [
+      1280,
+      1053
+    ]
+  },
+  {
+    "page": "6",
+    "reference_sha256": "6a34cf2170ad6518e771bd2f8ca6e98c5961d60f00c56a1604fb3fb5fcc8fdcf",
+    "canvas": [
+      1280,
+      1077
+    ]
+  },
+  {
+    "page": "7",
+    "reference_sha256": "61c1f51b5ca029802a13605e269bb7364ee8e5f1b80b34297e66be092e095ac0",
+    "canvas": [
+      1280,
+      2147
+    ]
+  },
+  {
+    "page": "11",
+    "reference_sha256": "784d03902bb5e26294811c1164f57a2833bd259e1914a64c13468530ab8c2e94",
+    "canvas": [
+      1280,
+      1853
+    ]
+  },
+  {
+    "page": "19",
+    "reference_sha256": "07d91e980134d7f9e814f9f88148961f6ba962a9a04cd8f3b264afe6742c9ada",
+    "canvas": [
+      1280,
+      750
+    ]
+  },
+  {
+    "page": "36",
+    "reference_sha256": "c315a8e2a2f0b0c5850faacac256183dc77cb92d4bb0bcd41f4ade5933d5cfa9",
+    "canvas": [
+      1280,
+      2846
+    ]
+  },
+  {
+    "page": "58",
+    "reference_sha256": "5d4fd0a38267fd02f0d5f1be8e728e88705f1c49d6fd35d7f9c0948af89919fa",
+    "canvas": [
+      1280,
+      1391
+    ]
+  },
+  {
+    "page": "60",
+    "reference_sha256": "06d3159ee58b830954145a42038ae1d35c4b4c9d139bbc7c32b407a3ea2a530e",
+    "canvas": [
+      1280,
+      904
+    ]
+  },
+  {
+    "page": "62",
+    "reference_sha256": "767c275b97e89628b907bd61584943d6166a5027e37cce0af83362998e665a43",
+    "canvas": [
+      1280,
+      1547
+    ]
+  },
+  {
+    "page": "69",
+    "reference_sha256": "d8da162a74c73d61604035599ecea9cf7680c3656aa629dd27c1e4e90e054c72",
+    "canvas": [
+      1280,
+      817
+    ]
+  },
+  {
+    "page": "74",
+    "reference_sha256": "3d427c710229620770cfd3d10cd941f6c454de0fa004e7e6acc86116502bc3bb",
+    "canvas": [
+      1280,
+      1180
+    ]
+  },
+  {
+    "page": "77",
+    "reference_sha256": "0cfb0253291207d0915776c41a74174378898ff713c8adff4d688186f139aad8",
+    "canvas": [
+      1280,
+      1127
+    ]
+  },
+  {
+    "page": "87",
+    "reference_sha256": "f5bd885172053f722cf52a4cc0df657abd7ad5565adbbc24593455924a7fccad",
+    "canvas": [
+      1280,
+      1243
+    ]
+  },
+  {
+    "page": "104",
+    "reference_sha256": "4410c7d043356c47515623fd0bfcc4c8c062790425ca034cb193539992e47af2",
+    "canvas": [
+      1280,
+      1278
+    ]
+  },
+  {
+    "page": "117",
+    "reference_sha256": "e2bf07881950ebc5995fa6076b3250a5b2ebadf4528ec3d6d00b8872a5d541bd",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "171",
+    "reference_sha256": "5c0597b416679a6bb3ac3dadbbc762257d10682e846b8c82409f1c70b7df1410",
+    "canvas": [
+      1280,
+      2447
+    ]
+  },
+  {
+    "page": "178",
+    "reference_sha256": "01e14234f08182458d262bf493d7a6ce018ee54b21741421e4e026fe7fdc906e",
+    "canvas": [
+      1280,
+      2374
+    ]
+  },
+  {
+    "page": "188",
+    "reference_sha256": "7a7c2317c04b39fe58b914e92f2fed85842186b513116865672bc37542a97740",
+    "canvas": [
+      1280,
+      1414
+    ]
+  },
+  {
+    "page": "233",
+    "reference_sha256": "7a2e4e3d90267a7304e544ca6fdf5240a645dd8519aa3b2feda0afaa77b5dc70",
+    "canvas": [
+      1280,
+      2463
+    ]
+  },
+  {
+    "page": "247",
+    "reference_sha256": "ae9c1fa72a9607119b445ad26ff80d83045cf88d2ba33a99090767ac050bf1a7",
+    "canvas": [
+      1280,
+      1830
+    ]
+  },
+  {
+    "page": "298",
+    "reference_sha256": "ce8687cba80c26bb1623e791a862a36903b5720b98dd6959754a3150bd14c67c",
+    "canvas": [
+      1280,
+      1968
+    ]
+  },
+  {
+    "page": "309",
+    "reference_sha256": "898a38856da43b126abf347988a4700c645cbf97c41465294b6f9ba1e6c72d3e",
+    "canvas": [
+      1280,
+      1503
+    ]
+  },
+  {
+    "page": "340",
+    "reference_sha256": "39ee6dce36136cadebf22750ca23a24b9e51af9b963e7e74c0e5a5591ba72380",
+    "canvas": [
+      1280,
+      817
+    ]
+  },
+  {
+    "page": "341",
+    "reference_sha256": "b30a0d1801b9548f72a1e575556808977ae70e344e77fcb7e4b2a7f3cd65e179",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "348",
+    "reference_sha256": "cac44bc198b26b8a71bf4e0c08ae17e13f4862f7687844d482203b7e366b615a",
+    "canvas": [
+      1280,
+      3299
+    ]
+  },
+  {
+    "page": "360",
+    "reference_sha256": "406f8e4d2cdaaae22b85be354be880b5bfe5ac2d45c096f3ff7c8aea5de58389",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "370",
+    "reference_sha256": "02ddbb7a23578a3cdbf117c9f7da28974fa014f317b66e4e24f8554c247ac0eb",
+    "canvas": [
+      1290,
+      1581
+    ]
+  },
+  {
+    "page": "391",
+    "reference_sha256": "5aa02034953cebcebc26254f642bc737e960a29353161dccc546a2f14a0d71a7",
+    "canvas": [
+      1280,
+      735
+    ]
+  },
+  {
+    "page": "395",
+    "reference_sha256": "046a83de742406f6f419082276ed01d15bc75b755459e6efa9ec3c7dea413b1c",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "424",
+    "reference_sha256": "2ee4a68c706898b36dbba08160c96dd653bc026090f0ca9c1cf7961198be3bbf",
+    "canvas": [
+      1280,
+      1034
+    ]
+  },
+  {
+    "page": "512",
+    "reference_sha256": "f80d26f0657412c3ae45289161cc3910bd4458ed587438447ab4b78535ee3cf7",
+    "canvas": [
+      1280,
+      1261
+    ]
+  },
+  {
+    "page": "525",
+    "reference_sha256": "650cffe147619391df5cf9c69dbae3220a5bcb96cb08fc7f44d20d492c3324e7",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "540",
+    "reference_sha256": "a53655f49e14234492831594f246a8013d903367c558b0ce49ecdcc6cb6ad3ff",
+    "canvas": [
+      1280,
+      1309
+    ]
+  },
+  {
+    "page": "584",
+    "reference_sha256": "0416505d812033c0e1147bf4fa6832617539174b9ee3b962d63eb6c76015ba6d",
+    "canvas": [
+      1280,
+      1156
+    ]
+  },
+  {
+    "page": "615",
+    "reference_sha256": "583c7a3b6a275510675975353a84985cdcd5b7b241a211a02494fdf26859f001",
+    "canvas": [
+      1280,
+      3062
+    ]
+  },
+  {
+    "page": "659",
+    "reference_sha256": "60f12b58d094e38c9a8a808f20491f15f12406998ba817ab84763c72196a6df4",
+    "canvas": [
+      1280,
+      1495
+    ]
+  },
+  {
+    "page": "689",
+    "reference_sha256": "f1c386e170ba9d6c13194ec04e0003375c3c1eab8e0eff5299c2379030b8848b",
+    "canvas": [
+      1280,
+      1032
+    ]
+  },
+  {
+    "page": "721",
+    "reference_sha256": "928da94429a19140d771cb2019a77cedb0dd8a02a772c6dc80a5bc9b31ddaa99",
+    "canvas": [
+      1280,
+      976
+    ]
+  },
+  {
+    "page": "723",
+    "reference_sha256": "2d45a1f13080935b457e6224fcaa1e6bdb7db0e4569aac37020b8855fd06e4be",
+    "canvas": [
+      1280,
+      1147
+    ]
+  },
+  {
+    "page": "777",
+    "reference_sha256": "b658d8b6ab71fe641513f5adf486cb4249c4e558dcec287f2dcd4081ca421e80",
+    "canvas": [
+      1280,
+      1482
+    ]
+  },
+  {
+    "page": "792",
+    "reference_sha256": "c9302a4cc05bf2bf1a1ca22ce6939fc67f46cb90df0b605625a89781fb950e27",
+    "canvas": [
+      1280,
+      3119
+    ]
+  },
+  {
+    "page": "833",
+    "reference_sha256": "d5956a3f4872621eaf41a67686545072b327dd2457616c1582ffe83cde784cf8",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "927",
+    "reference_sha256": "d112b65c6d34fdaa0a36d153db057f4dc2c43422c341b5ee5aea7b364c29e729",
+    "canvas": [
+      1280,
+      1198
+    ]
+  },
+  {
+    "page": "940",
+    "reference_sha256": "d40aeef99cde6033ba8e6b3af67315fd0522e81b20ddf840da561e1db35b524c",
+    "canvas": [
+      1280,
+      1074
+    ]
+  },
+  {
+    "page": "987",
+    "reference_sha256": "c3323a37b87f54327b996272ea4065944a49307800640c7e564c931489099b73",
+    "canvas": [
+      1280,
+      2189
+    ]
+  },
+  {
+    "page": "988",
+    "reference_sha256": "8b276be73b542c61ba3926f7dbb6548dd3c244571b91edcce90e4b9eb3282344",
+    "canvas": [
+      1280,
+      751
+    ]
+  },
+  {
+    "page": "1002",
+    "reference_sha256": "7295de73d6360ee6550598ac0a6bb9cd1d3ada1be7dfe4e6d409eca88a42ff38",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1009",
+    "reference_sha256": "694baab806dde27ba10785ada11970cc8003a96e4fc96c44cdff28ab75768e50",
+    "canvas": [
+      1280,
+      1640
+    ]
+  },
+  {
+    "page": "1034",
+    "reference_sha256": "057c4f8c5914b077302cbbfc43c40941b2aa26702d0e0aca18f1530ea8a700fa",
+    "canvas": [
+      1280,
+      1122
+    ]
+  },
+  {
+    "page": "1037",
+    "reference_sha256": "2d6cd9ad92c8c152fe53adf5a147a394906cc8d5b090ba59656401a963fe63a4",
+    "canvas": [
+      1280,
+      2259
+    ]
+  },
+  {
+    "page": "1041",
+    "reference_sha256": "fb1411cb9ceb63960513a616e7c3dc1afc19990c22d793ea2feb87dc430eb860",
+    "canvas": [
+      1280,
+      767
+    ]
+  },
+  {
+    "page": "1071",
+    "reference_sha256": "e564ae1dd8fbf75763583e15b1e7256ad8e4ee5ff9d960d8825f21ea1d532e67",
+    "canvas": [
+      1280,
+      2063
+    ]
+  },
+  {
+    "page": "1078",
+    "reference_sha256": "ab186cb5b4a246159487a2973e9d76e5a1db2db245708aee83bc74d186338826",
+    "canvas": [
+      1283,
+      1277
+    ]
+  },
+  {
+    "page": "1087",
+    "reference_sha256": "43ac76a742af308861d10b8ab29642201d3d9dad8a4909439c67e41ffb8de814",
+    "canvas": [
+      1280,
+      3028
+    ]
+  },
+  {
+    "page": "1089",
+    "reference_sha256": "c9d0bcc047513fa7c27139a7f000f3711b8c1db6cfd066986b7df22360cb7260",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1118",
+    "reference_sha256": "e9ad6220083b954accd063a32d79be24d8aa2a58ad647a999c9bb52b2a404fa2",
+    "canvas": [
+      1280,
+      809
+    ]
+  },
+  {
+    "page": "1137",
+    "reference_sha256": "603fa77e8431bef8064b9d9bd4d075cea199b1f9f6d51c5db1cc9593fb7da83d",
+    "canvas": [
+      1280,
+      1642
+    ]
+  },
+  {
+    "page": "1198",
+    "reference_sha256": "abfdb51804b6b79c56c6e58cab3cd135fc2e20d295b453e503c4a1278805a7f4",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1199",
+    "reference_sha256": "6613884db8df81a8f3dc76e93835db0ac969eaa25394d283cb4b7cec1d96b819",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1215",
+    "reference_sha256": "5fa43f8ec5c4ebc9fdac49833b1f19f4e2f89131fe2c584f2b192bd20668e1ad",
+    "canvas": [
+      1280,
+      1468
+    ]
+  },
+  {
+    "page": "1223",
+    "reference_sha256": "227eff10d2ebbc1b9691f3bffb71ea49ffa8cb307793eda9ae11174a2c7b4081",
+    "canvas": [
+      1280,
+      1997
+    ]
+  },
+  {
+    "page": "1262",
+    "reference_sha256": "d1c76545b53232ad0df6f2daccabbe8d26dbad72aba8afba52a8d7e25efa8228",
+    "canvas": [
+      1280,
+      1152
+    ]
+  },
+  {
+    "page": "1332",
+    "reference_sha256": "ec80541f022c4cc032eee7fff0fae5b3e6a2389f0b382035c550174e429ee4cd",
+    "canvas": [
+      1280,
+      2786
+    ]
+  },
+  {
+    "page": "1352",
+    "reference_sha256": "76814080c4344627f7aa8a83d561648b96d312610b7230887838285b47d56067",
+    "canvas": [
+      1280,
+      986
+    ]
+  },
+  {
+    "page": "1379",
+    "reference_sha256": "f6aae17078a1ddf616b521d62b8e206db0544cd75bd39fd54b66c3001c41c6d7",
+    "canvas": [
+      1280,
+      907
+    ]
+  },
+  {
+    "page": "1405",
+    "reference_sha256": "eff545c146a5897c16b56c0a5357800179a4a8c2ed29357fd4eb1a3c8863beb6",
+    "canvas": [
+      1280,
+      1923
+    ]
+  },
+  {
+    "page": "1438",
+    "reference_sha256": "4f8b19bf0e8225d00400fb120db2774718dfe5c5cf1e93e4c8d55921c60c4748",
+    "canvas": [
+      1280,
+      1321
+    ]
+  },
+  {
+    "page": "1445",
+    "reference_sha256": "db8661b5a7507e564f5487aaf0dfb1ed82febaac943c421895b8e94627a7800b",
+    "canvas": [
+      1280,
+      1949
+    ]
+  },
+  {
+    "page": "1492",
+    "reference_sha256": "752b0c6f56e42a126b04a042edaf1e47b7ff56311bf7eddfe730764cfca5aef1",
+    "canvas": [
+      1280,
+      1143
+    ]
+  },
+  {
+    "page": "1493",
+    "reference_sha256": "81061eb2c07369f3fc941ce189eda1e1c400eefb46b9e3590cbb0d58844b62d8",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1519",
+    "reference_sha256": "030ef0bde5a91d95ed09312c6e3c69e14a1f3fc76e9c0e0c307111de10b57488",
+    "canvas": [
+      1280,
+      1530
+    ]
+  },
+  {
+    "page": "1527",
+    "reference_sha256": "9591e89c09a43903153262f6e0b1ce109e67a8479d75e92d70925103e85ea660",
+    "canvas": [
+      1280,
+      1504
+    ]
+  },
+  {
+    "page": "1565",
+    "reference_sha256": "c613eb9ac2b904f1cbb756abf4086b135a0921fc811341d1e25e92be413a0723",
+    "canvas": [
+      1280,
+      1077
+    ]
+  },
+  {
+    "page": "1574",
+    "reference_sha256": "98ef971fb38750f3b329ad2da6aeb5fd41a60491427c79cb7e404e1715cbda01",
+    "canvas": [
+      1280,
+      1952
+    ]
+  },
+  {
+    "page": "1580",
+    "reference_sha256": "db3ec84d27d76b70d7fcadf6779d5105cf388a584d124917ffa1722f732d71da",
+    "canvas": [
+      1280,
+      2429
+    ]
+  },
+  {
+    "page": "1673",
+    "reference_sha256": "ef98f9a64c4bfb8b65a571e17131361d967ca510cec4b40bd64d0f24e1f39803",
+    "canvas": [
+      1280,
+      2096
+    ]
+  },
+  {
+    "page": "1679",
+    "reference_sha256": "0b85162cf34c64f1d09b360bc2f6edb33a14f5439e1dbc49cfc5fc96a1501777",
+    "canvas": [
+      1280,
+      1498
+    ]
+  },
+  {
+    "page": "1784",
+    "reference_sha256": "5e8794a08cbd713b0e2e97688e982a104b977d1b6657a9e35da737c52fd72328",
+    "canvas": [
+      1280,
+      3284
+    ]
+  },
+  {
+    "page": "1799",
+    "reference_sha256": "178a110baee7a96d99e2c4f3acb885b5fdc863e3880d8f0cc0fec5300a4a7076",
+    "canvas": [
+      1280,
+      2064
+    ]
+  },
+  {
+    "page": "1800",
+    "reference_sha256": "98b8b9a9ff83d9da33cbbb01a81f36c5047b5b1207dd7e72910f67dfd3888655",
+    "canvas": [
+      1280,
+      2168
+    ]
+  },
+  {
+    "page": "1895",
+    "reference_sha256": "5417d6ca06cb0666ae4ce89ba41db4e8ffb7ee221e852983608314188bd83a04",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1915",
+    "reference_sha256": "080822569af4a1edd22a53ec82502a458c4deb44388c6b682224ab3b05bc7b9e",
+    "canvas": [
+      1280,
+      777
+    ]
+  },
+  {
+    "page": "1934",
+    "reference_sha256": "f362b0ce8af31fdc6c191dd4d4cd8d22fa6bb4a0ba7bebde3b1c424af09caa82",
+    "canvas": [
+      1280,
+      2025
+    ]
+  },
+  {
+    "page": "1942",
+    "reference_sha256": "89fb7c2f95e8317ab5c7f5798e417f89f396c89823e788fdd2023953593ec7d1",
+    "canvas": [
+      1280,
+      3198
+    ]
+  },
+  {
+    "page": "1954",
+    "reference_sha256": "245861e67fc20a02b0d0e424d39ee25ec743b80829c34ad27da8fa1a22cd54af",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "1963",
+    "reference_sha256": "1403f50c3d3b49d228b5107b2364265e7694d25c35c6f0d16a7ae9436088c867",
+    "canvas": [
+      1280,
+      1745
+    ]
+  },
+  {
+    "page": "1967",
+    "reference_sha256": "cf50463961723585457003baa57acee5c307633659fbe3d0e92e1c50fccaa8b9",
+    "canvas": [
+      1280,
+      1129
+    ]
+  },
+  {
+    "page": "1974",
+    "reference_sha256": "af31d9c67bec48cc730356248c6343f391bb180c1743da74d601db3a00d3abc4",
+    "canvas": [
+      1280,
+      1126
+    ]
+  },
+  {
+    "page": "1990",
+    "reference_sha256": "eb40f1bc96c75615e1db4c1d54042e998e8c1d6cac694af0f65884a04f80ca67",
+    "canvas": [
+      1280,
+      1242
+    ]
+  },
+  {
+    "page": "2095",
+    "reference_sha256": "0f6874be85fd2cb1155f105ff3939a722dcd049ce20181c21dc2187410259666",
+    "canvas": [
+      1280,
+      1796
+    ]
+  },
+  {
+    "page": "2138",
+    "reference_sha256": "9edb776da8ffe2a26c33a8cf12447c821d2dacdf71754b7808c1ff3fcc40bd4f",
+    "canvas": [
+      1280,
+      1914
+    ]
+  },
+  {
+    "page": "2140",
+    "reference_sha256": "be08df283cd9c894bce3b618854593a2a49546b7f43991344b3b27f3e38454ca",
+    "canvas": [
+      1280,
+      913
+    ]
+  },
+  {
+    "page": "2141",
+    "reference_sha256": "3c48714fa590e5579f7d72aef411fa613e078ddfc8fa68b0392de1eec9e44e74",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "2154",
+    "reference_sha256": "aa8b342c78650de2ac945cc88836df8564547f39a4c49217bfe0d36dcd7417cb",
+    "canvas": [
+      1280,
+      2916
+    ]
+  },
+  {
+    "page": "2222",
+    "reference_sha256": "0e2e1aaa0862a55cb10a50681c61ee08f5e1cd7b5a73d7ba286755886f2972f8",
+    "canvas": [
+      1280,
+      1418
+    ]
+  },
+  {
+    "page": "2282",
+    "reference_sha256": "dcfbbb5da01939da308c6c18b2196eacc11421f0257d82bf6e6b4ef87abe7e9e",
+    "canvas": [
+      1280,
+      1358
+    ]
+  },
+  {
+    "page": "2293",
+    "reference_sha256": "a3d0e7b4dd1d41298f4aac7b37b1a944c7d69d919e0fdd5466babc8c8d61af6c",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "2303",
+    "reference_sha256": "b860d473c5b5f0d4c2bf24e7966ebc83e768ddd7a35e62ec0e90b4147abdbf94",
+    "canvas": [
+      1280,
+      1234
+    ]
+  },
+  {
+    "page": "2310",
+    "reference_sha256": "b4e4a9719daee4fd40c530dbd392d9e629805e70a229286eef39c48af2c70191",
+    "canvas": [
+      1280,
+      1063
+    ]
+  },
+  {
+    "page": "2321",
+    "reference_sha256": "2b24d293d9d124ba3f5938d27b263079e46767eb9223a7254ce37196300a19d3",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "2331",
+    "reference_sha256": "24fd78e9e7dc4a0a1cf5fcf5e031a36b6a51e890dd44ca0d1ddc0c662852ae2e",
+    "canvas": [
+      1280,
+      1518
+    ]
+  },
+  {
+    "page": "2333",
+    "reference_sha256": "3be4eccc824447cc87618043df2943527cac82f471e61679d6e27b497f76be38",
+    "canvas": [
+      1280,
+      962
+    ]
+  },
+  {
+    "page": "2387",
+    "reference_sha256": "eb4345c2b752b8527e57dc3e87fad0161f4249258e0c22b97c4e95da5be8790f",
+    "canvas": [
+      1280,
+      2226
+    ]
+  },
+  {
+    "page": "2447",
+    "reference_sha256": "5d75e460b81170fbcbc696292244b1bfc4592e2ecd88649fa7c166b532fd931f",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "2504",
+    "reference_sha256": "f4a16d1ca59192c35e66ffba1a96aff8fca3c3a254b43f068b0ad4999e768170",
+    "canvas": [
+      1280,
+      2160
+    ]
+  },
+  {
+    "page": "2749",
+    "reference_sha256": "135ad7d4239a682ab947f9910c2729fc269a83db88a2991a002ebc5f4d707241",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "2789",
+    "reference_sha256": "708ff948d75800886d0b645094ebe904e3fad457e08c5a2f17192d50f858477c",
+    "canvas": [
+      1280,
+      3042
+    ]
+  },
+  {
+    "page": "2818",
+    "reference_sha256": "34325b70c8662e31d90c8b5af68fd5a64050951b5a4c3188e1c480f838eeb7f8",
+    "canvas": [
+      1280,
+      1714
+    ]
+  },
+  {
+    "page": "2822",
+    "reference_sha256": "ecfda872b0897e73dae99490aa432153eca3daa055bde4dd71846cdc6c516d97",
+    "canvas": [
+      1280,
+      736
+    ]
+  },
+  {
+    "page": "2830",
+    "reference_sha256": "72e480f0dc0062e2bb7a631bec39d76afa3f3451e5fb59e91165fd9d93434d09",
+    "canvas": [
+      1280,
+      2001
+    ]
+  },
+  {
+    "page": "2863",
+    "reference_sha256": "10047024d013525c94437bd0237349059bc403e0ea427515b8e46d4f4ae39a9d",
+    "canvas": [
+      1280,
+      1748
+    ]
+  },
+  {
+    "page": "2883",
+    "reference_sha256": "e45da0e29e83907e907a36b37f6595719fc7e36003735a3816411a5be4e4d268",
+    "canvas": [
+      1280,
+      1780
+    ]
+  },
+  {
+    "page": "2932",
+    "reference_sha256": "b4ff433308cbb58893b266535df64ce89c461ee23a414618969c8857909ab51c",
+    "canvas": [
+      1280,
+      1828
+    ]
+  },
+  {
+    "page": "2933",
+    "reference_sha256": "5115b6a41958daec4db2c1184a308fd5f8f986095ce87bcb1d4b0e6c29dee8d9",
+    "canvas": [
+      1280,
+      1366
+    ]
+  },
+  {
+    "page": "2975",
+    "reference_sha256": "b52fdb3d5f9838487b398c5303fd3e1a7296901339f845608d1d827771a6de4a",
+    "canvas": [
+      1280,
+      973
+    ]
+  },
+  {
+    "page": "2976",
+    "reference_sha256": "aea79d8acf6b71a2db4b6bed83aa85aaa6c8b9f5fd8a13be55d7614867163e8a",
+    "canvas": [
+      1280,
+      1040
+    ]
+  },
+  {
+    "page": "2997",
+    "reference_sha256": "3b087c710c20a481bcee1a7737923dceee35b001aaa38a3e1be17fde12037a3e",
+    "canvas": [
+      1280,
+      1383
+    ]
+  },
+  {
+    "page": "3004",
+    "reference_sha256": "831c2d3160f8ed608b47706a23c4e163ac1cf209d997d59130e10802fbc2c5bb",
+    "canvas": [
+      1280,
+      1283
+    ]
+  },
+  {
+    "page": "3010",
+    "reference_sha256": "9a26758b95261061d4bb4031903d7f935df2f96123aa4c1f73c5db5463aca8ea",
+    "canvas": [
+      1280,
+      2304
+    ]
+  },
+  {
+    "page": "3014",
+    "reference_sha256": "aac22b041c92f2c722f15ea84971e06caddd14976000da2111bfc30576a48b0d",
+    "canvas": [
+      1280,
+      2537
+    ]
+  },
+  {
+    "page": "3060",
+    "reference_sha256": "3e9bbe53a7eacbc5dc85d4f2b51b3a6d95e2f297571b62f904961b9fbd96e2b3",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "3107",
+    "reference_sha256": "1bb6d8f0a5bffe741dca92bd99d42089a144ce5fbb1d8de96836ef7c539e9fda",
+    "canvas": [
+      1280,
+      2193
+    ]
+  },
+  {
+    "page": "3110",
+    "reference_sha256": "d18af8c8e14bdf54e72829d8aba8433502d571d33b23d56258c43e7915b078c8",
+    "canvas": [
+      1280,
+      2753
+    ]
+  },
+  {
+    "page": "3111",
+    "reference_sha256": "82cdd6b3087ffc7a1121ec90177aab87442346866d6d2f83e78cd04b6162bc5d",
+    "canvas": [
+      1280,
+      1508
+    ]
+  },
+  {
+    "page": "3263",
+    "reference_sha256": "07e94a583a5ca67851d7717108155ea1b02445ab50691e337060892a3c2b9860",
+    "canvas": [
+      1280,
+      945
+    ]
+  },
+  {
+    "page": "3273",
+    "reference_sha256": "a2b88a72ad269d7504e21c25aded5111fd9a806e063a9037227da227f5701367",
+    "canvas": [
+      1280,
+      1021
+    ]
+  },
+  {
+    "page": "3288",
+    "reference_sha256": "182509215b964d79a9bbe4c827fa07852453c1197d9949aa2370e7f8753e53a2",
+    "canvas": [
+      1280,
+      2216
+    ]
+  },
+  {
+    "page": "3367",
+    "reference_sha256": "283ef0970dc376d173bf6d72547b4279eb3a6405b1c401b22110819fa99113a0",
+    "canvas": [
+      1280,
+      875
+    ]
+  },
+  {
+    "page": "3380",
+    "reference_sha256": "b98d2bf5625e5ccc10dfbaaf861bff4d53050804f1945138352ad78161bbdc66",
+    "canvas": [
+      1280,
+      1100
+    ]
+  },
+  {
+    "page": "3417",
+    "reference_sha256": "884b4721fbde10287dee93b6791a584a194087ee1c05b58f839cb2cfa0583bf3",
+    "canvas": [
+      1280,
+      1004
+    ]
+  },
+  {
+    "page": "3497",
+    "reference_sha256": "718296ef1b8ba42ac8f52420aa1dc59594d4dc2d38cf685021d1665d3a8b1132",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "3501",
+    "reference_sha256": "bd3a7a245610512979d01474134aebaffd497beb6c666ef1595d583745c45b3b",
+    "canvas": [
+      1280,
+      1596
+    ]
+  },
+  {
+    "page": "3517",
+    "reference_sha256": "71045285e9840b285eb3436ff0a3d1dfdb80881ebc3e4c3c43ef9defc955e2b9",
+    "canvas": [
+      1280,
+      1000
+    ]
+  },
+  {
+    "page": "3714",
+    "reference_sha256": "e2d0654d5bf42ddb7e7b5f81e6edd2cdde4542c1c4495bddbb515c9b3e418f41",
+    "canvas": [
+      1280,
+      2378
+    ]
+  },
+  {
+    "page": "3747",
+    "reference_sha256": "abe1913712b7ee0876311239e4023875b79defd2f05947e68c2d6599e63f4821",
+    "canvas": [
+      1280,
+      1575
+    ]
+  },
+  {
+    "page": "3769",
+    "reference_sha256": "dda4f7a15d9cad732cecd65b91dc022c63dbb192d6205303ed98ec3637fe8ced",
+    "canvas": [
+      1280,
+      1988
+    ]
+  },
+  {
+    "page": "3847",
+    "reference_sha256": "aadf46d6c49e3e6b52867e7b8a43f628570f7ea45e5194dcfee83c9bc63c8e0f",
+    "canvas": [
+      1280,
+      862
+    ]
+  },
+  {
+    "page": "3850",
+    "reference_sha256": "349ad6565a2e719f336d67c89128cef9d8ccb41e27894588154eded8ca7a401a",
+    "canvas": [
+      1280,
+      2288
+    ]
+  },
+  {
+    "page": "3876",
+    "reference_sha256": "93ba00e7cc3e285f9325a1017c30f7ddb75be398ba1bd89fd8d626548d5966d1",
+    "canvas": [
+      1280,
+      2786
+    ]
+  },
+  {
+    "page": "3928",
+    "reference_sha256": "063e956ea6159ef7f3002883414cd84eed90bf4a09df2df9525df7a5bfc1f244",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "4084",
+    "reference_sha256": "31e921907fc24ff06d61ef00843d05e6d48bb5cdebd999fdc94f3c83eb52e96f",
+    "canvas": [
+      1280,
+      2091
+    ]
+  },
+  {
+    "page": "4097",
+    "reference_sha256": "3222855582e008c41ed25fd07a8ec382731f7e068bb007e5ad1cbc99500ca697",
+    "canvas": [
+      1280,
+      1351
+    ]
+  },
+  {
+    "page": "4169",
+    "reference_sha256": "95a7529511a0e66ae1c71d98189b1c4cfa9374080ba8d47184d4aa5d60edb753",
+    "canvas": [
+      1280,
+      890
+    ]
+  },
+  {
+    "page": "4176",
+    "reference_sha256": "fe0a6428b3c5302373cecb4c822a2364ceb40a4fc76f45b08df542ee9e215149",
+    "canvas": [
+      1280,
+      1060
+    ]
+  },
+  {
+    "page": "4202",
+    "reference_sha256": "b95ad317cf1ecc953130227ce653f173a22eefa9938b8be01d6bda1f4f3615f9",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "4211",
+    "reference_sha256": "9e69d34fb593e7831591b1952f75a5264e7f94f9289efeefed2d96f0f8301367",
+    "canvas": [
+      1280,
+      2437
+    ]
+  },
+  {
+    "page": "4241",
+    "reference_sha256": "d30e925050826552b1999e398ba6903c82e219c3176505ca1876b86bbe65c230",
+    "canvas": [
+      1280,
+      1739
+    ]
+  },
+  {
+    "page": "4249",
+    "reference_sha256": "77ebb63272517ca394b75295315ca198dc65fc90600ffdfa32f008303c42150f",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "4260",
+    "reference_sha256": "49631ae5fd8f37d24040328885d5729dac6263456aed2436b610889530ee00a1",
+    "canvas": [
+      1280,
+      1794
+    ]
+  },
+  {
+    "page": "4272",
+    "reference_sha256": "3b97213ed558d8d9c5a972272861e78f29f506e752af1d4fee86b91e232b1efd",
+    "canvas": [
+      1280,
+      1353
+    ]
+  },
+  {
+    "page": "4300",
+    "reference_sha256": "04b141e02c63f5873e8323c1a1a7ee9498b275990116320f0b593859f441b0ac",
+    "canvas": [
+      1280,
+      2128
+    ]
+  },
+  {
+    "page": "4305",
+    "reference_sha256": "de5178d2df681a1425702627fc5bbf3f283645ea6060db10215a29210866f50e",
+    "canvas": [
+      1280,
+      826
+    ]
+  },
+  {
+    "page": "4399",
+    "reference_sha256": "78a9e5699d4576bc0d2388682130bd1255dddb9adcfde53add9cbe02c126bb89",
+    "canvas": [
+      1280,
+      1094
+    ]
+  },
+  {
+    "page": "4405",
+    "reference_sha256": "733ed31f5f231ea262d6cc6421e8757db2ed65452b812dd9419331fc3c5789da",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "4408",
+    "reference_sha256": "03ffcb41cc33a4c117f251e302d8fabc13d095d123181b8501e9b77593d3ffa8",
+    "canvas": [
+      1280,
+      1238
+    ]
+  },
+  {
+    "page": "4410",
+    "reference_sha256": "ca9ab6cd1f8c72d0d269adf65f6912127b33cbc75985e5ec2388db80993a932b",
+    "canvas": [
+      1280,
+      1308
+    ]
+  },
+  {
+    "page": "4428",
+    "reference_sha256": "c37a0eca20e6af65000ab583ca78e7eb9a3d9e1dfbc4ee6f6dcf60a0264edc71",
+    "canvas": [
+      1280,
+      2271
+    ]
+  },
+  {
+    "page": "4512",
+    "reference_sha256": "f76532997cc821c4bcc4b98b5af005f9351cfd884cb0edd408c199f6e9fa8d56",
+    "canvas": [
+      1280,
+      1453
+    ]
+  },
+  {
+    "page": "4518",
+    "reference_sha256": "9b5f5fc46d1ad67601a2f44674fc23df0248e726a89a99f04aad1cb34ce0d39f",
+    "canvas": [
+      1280,
+      1390
+    ]
+  },
+  {
+    "page": "4618",
+    "reference_sha256": "571e02bfed99a57f56cc2c6a265d98990367c4896d0e2979c4184ead0cffb43b",
+    "canvas": [
+      1280,
+      1011
+    ]
+  },
+  {
+    "page": "4630",
+    "reference_sha256": "b0ed7bb237fb4c25ec4e8085ca10101fded1c7397b81eace3364ef703390aacc",
+    "canvas": [
+      1280,
+      1915
+    ]
+  },
+  {
+    "page": "4677",
+    "reference_sha256": "dcde2b14455a0ca0ed93874b4e8d46f2cf42dfa5418741c79c9a8b0def0c29e5",
+    "canvas": [
+      1280,
+      1129
+    ]
+  },
+  {
+    "page": "4695",
+    "reference_sha256": "30db6a1ccaf525e5c448b9fa61fed20c854c066c0803ac44008ef44ce60f3576",
+    "canvas": [
+      1280,
+      1849
+    ]
+  },
+  {
+    "page": "4848",
+    "reference_sha256": "1c5e960ed56a193335ce560164cf17f4769de79a3346d6dca1df30b8fda09b20",
+    "canvas": [
+      1280,
+      2167
+    ]
+  },
+  {
+    "page": "4865",
+    "reference_sha256": "b80d0be67dee8bcc79a9a5a30460a58dafe2d4d1074e2699b06780e20609426f",
+    "canvas": [
+      1280,
+      2285
+    ]
+  },
+  {
+    "page": "4878",
+    "reference_sha256": "6247955f5c3345ae18fd69ebd58c379d70131aa7c53a3c94c22ff61c7d018b03",
+    "canvas": [
+      1280,
+      805
+    ]
+  },
+  {
+    "page": "4986",
+    "reference_sha256": "b07fbd2d032027a2f92e587e15c1bb3371a38454db3ce2904bc22078088e02c6",
+    "canvas": [
+      1280,
+      1463
+    ]
+  },
+  {
+    "page": "5089",
+    "reference_sha256": "7ccc00fdc2401bdf3ce435604851e5c6ad2a8361702a981f8466a43836d01dc5",
+    "canvas": [
+      1280,
+      1383
+    ]
+  },
+  {
+    "page": "5107",
+    "reference_sha256": "d5b07078367cdce40daed8376dad995404313237e72bab1b3bbe066d84728769",
+    "canvas": [
+      1280,
+      1250
+    ]
+  },
+  {
+    "page": "5177",
+    "reference_sha256": "2e7f9e319b523c65f0c3dc5efa9d10ce82782a17c50b63773a831ce9260f0c01",
+    "canvas": [
+      1280,
+      1340
+    ]
+  },
+  {
+    "page": "5201",
+    "reference_sha256": "a027d905ed55249c064c76bb0e0968a88b0bf80f0f0318ec440c5bf9f4d3d919",
+    "canvas": [
+      1280,
+      1584
+    ]
+  },
+  {
+    "page": "5257",
+    "reference_sha256": "21128d8f21d7ae555631825354bafe6fa00e847bb72bf2fadfd462f4ce73cb36",
+    "canvas": [
+      1280,
+      935
+    ]
+  },
+  {
+    "page": "5408",
+    "reference_sha256": "e640e344ce6e387593f6cce5ffd71af3c5cfa3a5c14ee58355269c171e767578",
+    "canvas": [
+      1280,
+      1279
+    ]
+  },
+  {
+    "page": "5485",
+    "reference_sha256": "cb353e8e8ce98fe50a4112f877fa43fd4a98bfa9d823830def9c207eba6622a9",
+    "canvas": [
+      1280,
+      1898
+    ]
+  },
+  {
+    "page": "5533",
+    "reference_sha256": "39373477fce106836ee940f3d96d1e2f208f01877c3c823dd06f94b3bb581d1f",
+    "canvas": [
+      1280,
+      1418
+    ]
+  },
+  {
+    "page": "5671",
+    "reference_sha256": "30254823fc84b8ac7d08a18969fb26e76ba4792265f85b0d62351cf7dac5a059",
+    "canvas": [
+      1280,
+      2102
+    ]
+  },
+  {
+    "page": "5672",
+    "reference_sha256": "b34bf0354f0d9d7c1c6323e7a9d9998500b40f506002fbb0b1a76520c1d8dffe",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "5697",
+    "reference_sha256": "fbd6e256d15c9cb3034f77069f0a07bc186d21746cab1305449188b0e7e13f6b",
+    "canvas": [
+      1280,
+      2433
+    ]
+  },
+  {
+    "page": "5718",
+    "reference_sha256": "19b3f0148682934be2c12ce31bbb6a20c2e69a7455caa54b39f2a5db83679bac",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "5755",
+    "reference_sha256": "5e67e4106b19dfaa11624ca0054c2c529495307868bff87bcf5ee2949902ebfd",
+    "canvas": [
+      1280,
+      1221
+    ]
+  },
+  {
+    "page": "5761",
+    "reference_sha256": "09197136893dc7e15176177ffc0adfaf6f55774e6a0e2ed7a89c3efda08de33c",
+    "canvas": [
+      1280,
+      1145
+    ]
+  },
+  {
+    "page": "5799",
+    "reference_sha256": "0956fccaf84904b44d88730619f20eeedfc2a25dcd84c92a3b591affc225e642",
+    "canvas": [
+      1280,
+      1662
+    ]
+  },
+  {
+    "page": "5807",
+    "reference_sha256": "e4f272e297f1a96c570a20d192407c15990c42e1fe4a88cf70df67f8456515c0",
+    "canvas": [
+      1280,
+      721
+    ]
+  },
+  {
+    "page": "6018",
+    "reference_sha256": "54527c51b809ae12714f595f745d8dd3ecf489dddafd915cc31758b519dea816",
+    "canvas": [
+      1280,
+      1374
+    ]
+  },
+  {
+    "page": "6075",
+    "reference_sha256": "07caf45c2eeb91b5ade078bf1adcec6e0c523194f1ac4fdcc4e16a7d735b4856",
+    "canvas": [
+      1280,
+      1336
+    ]
+  },
+  {
+    "page": "6095",
+    "reference_sha256": "dd40854767513310ca864a7e89c4d6a7db560c530619d669feaba620ef3d5648",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "6098",
+    "reference_sha256": "aa98ebfc08960ffe09b16d5e47017a01ea043d81eccd5a22d8b2583820d6999e",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "6111",
+    "reference_sha256": "32db4a3cb5ac50c74d358cb9ed4cc273306723ac6cd8d8ff4ad95712ffda9911",
+    "canvas": [
+      1280,
+      1364
+    ]
+  },
+  {
+    "page": "6139",
+    "reference_sha256": "4cc9837311dfc4ce5a04f6ff3500a2f7fc90613e4f25348d885b96f9cbfe6d58",
+    "canvas": [
+      1280,
+      1033
+    ]
+  },
+  {
+    "page": "6159",
+    "reference_sha256": "20bf61a59ee36a8caf6a5505e4a6b58d4d7d7c3e3f16acd1356a01988c3dcd69",
+    "canvas": [
+      1280,
+      2413
+    ]
+  },
+  {
+    "page": "6315",
+    "reference_sha256": "c748fd12d26c1c7d7c50e854ae80abfae9cdcdc4d006146b80f691c5a3640829",
+    "canvas": [
+      1280,
+      1697
+    ]
+  },
+  {
+    "page": "6428",
+    "reference_sha256": "8234241dc8e8f863a000ff921a9190c7eb57f48c82ff2bb3e807f4f1bc5ead45",
+    "canvas": [
+      1280,
+      2661
+    ]
+  },
+  {
+    "page": "6440",
+    "reference_sha256": "ecf7c34b942d8f400637cd1dc181334726a2d3e3d059fdc69b5e873be42152ae",
+    "canvas": [
+      1280,
+      756
+    ]
+  },
+  {
+    "page": "6819",
+    "reference_sha256": "61042e77fcdbfe20b08ed2b61d84e9493e99b2979c740dab639e7b5a48ff3777",
+    "canvas": [
+      1280,
+      770
+    ]
+  },
+  {
+    "page": "6820",
+    "reference_sha256": "2dc44fb9fe756f4ab10c2acc56abe2c56801bc2c455db9ed803f33ac7a0d2ce9",
+    "canvas": [
+      1280,
+      2507
+    ]
+  },
+  {
+    "page": "6836",
+    "reference_sha256": "7b0961d4bd24abce9f8b3e1bfc29fa6a7ae789538c9f4652f78438cf41ac9de7",
+    "canvas": [
+      1280,
+      1012
+    ]
+  },
+  {
+    "page": "6941",
+    "reference_sha256": "f9a358c9173b0ebb8ac38324cb1ec49f919ceefebb4a8ec85863dc11e10dbe39",
+    "canvas": [
+      1280,
+      2362
+    ]
+  },
+  {
+    "page": "6946",
+    "reference_sha256": "cff5a40148e8141dba7f63cbdc307b8ae8f3296841394abc6462fc77b9709bb8",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "6957",
+    "reference_sha256": "b2558ed5c2ad4a2d8b7b6fe2e854f707345c37e0c7d4c754b8d5376c50785c75",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "6969",
+    "reference_sha256": "fec1706eca4efcf250b9105c8e523cf0d1753ba675f07ce0823979881d850b41",
+    "canvas": [
+      1280,
+      2000
+    ]
+  },
+  {
+    "page": "6998",
+    "reference_sha256": "50258623243680e41e353b182438b2415f92c53cc9b0ae06f3355af432ab0c0d",
+    "canvas": [
+      1280,
+      1870
+    ]
+  },
+  {
+    "page": "7170",
+    "reference_sha256": "befbf34431a09cf579681ff8f04a4b1786e8481bea5a5d2489e55262f7105b68",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "7186",
+    "reference_sha256": "ddcafc7d02ce62b9733901ab329a5b1858240f038e1fe95db0e8043148cd5bc1",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "7331",
+    "reference_sha256": "d6aadcf5e9883d9ae393f9c6a31d83ec8822634b68873900959ed20d53cb4195",
+    "canvas": [
+      1280,
+      1846
+    ]
+  },
+  {
+    "page": "7336",
+    "reference_sha256": "90bc07fa560a3b147dcea2810b3603e5bdcbf457561ecaf2966843827f3165e9",
+    "canvas": [
+      1280,
+      1511
+    ]
+  },
+  {
+    "page": "7530",
+    "reference_sha256": "44c8c0101814857a7b634374897a020cad4243140bfebf6e8246ead1e1bb40d0",
+    "canvas": [
+      1280,
+      960
+    ]
+  },
+  {
+    "page": "7557",
+    "reference_sha256": "928b8392f170e5341d21f596d6eb7f7067da1812fc57b655879422713ba1b2e0",
+    "canvas": [
+      1280,
+      726
+    ]
+  },
+  {
+    "page": "7638",
+    "reference_sha256": "29ef2c2efa67a1b5f3d7e604fe7ec47ba4d069f6c4d560da5331d858e6940292",
+    "canvas": [
+      1280,
+      1387
+    ]
+  },
+  {
+    "page": "7713",
+    "reference_sha256": "8e0de2905702e5d3a40a215df34301745965de589281360935e438d630e4fd13",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "7731",
+    "reference_sha256": "90ebf14fd5f1ce207d12687eab5bf8ea3a966aa915ba993e9f88c628e6d57232",
+    "canvas": [
+      1280,
+      784
+    ]
+  },
+  {
+    "page": "7833",
+    "reference_sha256": "e0c7eec5ab1e275274c8779f3e96d7ea8a83f2163f716a9310c0e2f1d74c7895",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "7853",
+    "reference_sha256": "59ac2ee634e39409906351f59c9a5e1fab77e693925795aa942872ddca9fbc7c",
+    "canvas": [
+      1280,
+      2396
+    ]
+  },
+  {
+    "page": "7864",
+    "reference_sha256": "97bec511f0d709f42e0214fc5de5c324838547763ce269b9dbb8fb0564cb80a4",
+    "canvas": [
+      1280,
+      1400
+    ]
+  },
+  {
+    "page": "7883",
+    "reference_sha256": "87b742cc0916047593237dbce46e0c9cbe92a6e272877022505e579d8bb7e137",
+    "canvas": [
+      1280,
+      1529
+    ]
+  },
+  {
+    "page": "7923",
+    "reference_sha256": "9b70277c0b982e7eea4cf3815ee2a04dffc0ca94e0b01035547b3bce5ce2c7f8",
+    "canvas": [
+      1280,
+      1479
+    ]
+  },
+  {
+    "page": "7955",
+    "reference_sha256": "631b8c3104d1208f233ddd7ffd3691d304586ec1a46aea3a74cd86342e76c7c2",
+    "canvas": [
+      1280,
+      1844
+    ]
+  },
+  {
+    "page": "7981",
+    "reference_sha256": "659f5a2ac4f40de001661c910b5e9ccab7876d76ddcf31eeca30b26f297619e6",
+    "canvas": [
+      1280,
+      763
+    ]
+  },
+  {
+    "page": "8091",
+    "reference_sha256": "ef29598e974094ab822a764007dfcd121ae0a26fef8ffdc262537d302f242799",
+    "canvas": [
+      1280,
+      1523
+    ]
+  },
+  {
+    "page": "8150",
+    "reference_sha256": "57b18a2180f80c805c58e02c68c47f969d39a2d99f50e0bfcd804aae1880f3fd",
+    "canvas": [
+      1280,
+      1211
+    ]
+  },
+  {
+    "page": "8232",
+    "reference_sha256": "364adeda0d678c6b8b23cde53b76fe2d9926e2e523e89054a469653b8f49fbce",
+    "canvas": [
+      1280,
+      1658
+    ]
+  },
+  {
+    "page": "8340",
+    "reference_sha256": "778d5c650f629a3420ca5447934a2bd940dd7516c5dc1e41adaf78d6d61c5edc",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "8366",
+    "reference_sha256": "117809fe876e3b9e619872570bb3650cb98a6f7fed4f68cf185ea260fce41f55",
+    "canvas": [
+      1280,
+      1880
+    ]
+  },
+  {
+    "page": "8368",
+    "reference_sha256": "9833bdb2890c252900c217f8ed276f687c486a9fa13a446991019e9d6f751c93",
+    "canvas": [
+      1280,
+      930
+    ]
+  },
+  {
+    "page": "8486",
+    "reference_sha256": "8600fe690dee0a0827745935945de4ced4851ba53dcc22d9904ca609ab72d5d2",
+    "canvas": [
+      1280,
+      756
+    ]
+  },
+  {
+    "page": "8512",
+    "reference_sha256": "3e3544db049eddfdc4d38787c09573cf351f4ed48cbfa43c49af8a724442ee26",
+    "canvas": [
+      1280,
+      1568
+    ]
+  },
+  {
+    "page": "8556",
+    "reference_sha256": "909a72b85cdbd7904b532d8ac0dd24d121cdd574a4d61932aefb0997958419ad",
+    "canvas": [
+      1280,
+      1256
+    ]
+  },
+  {
+    "page": "8625",
+    "reference_sha256": "ea6c47db456a560f8c36bc1dc712f10a743dd241a5cf931ed5a082771ba88a76",
+    "canvas": [
+      1280,
+      2076
+    ]
+  },
+  {
+    "page": "8639",
+    "reference_sha256": "6d7fc22b25f09578347eb121900893471e94a0c2a1bf4c27bdafaa1c24e1ca01",
+    "canvas": [
+      1280,
+      2266
+    ]
+  },
+  {
+    "page": "8654",
+    "reference_sha256": "cbf3e2b11f98818dcef607e6ead5a0393f0b871def4d51b0095df52ba0fa35ec",
+    "canvas": [
+      1280,
+      1475
+    ]
+  },
+  {
+    "page": "8659",
+    "reference_sha256": "ae1ce7a0f0a26670fa9d85c8d2f5c8abdb7f911c9767262da8277eaaef1403d5",
+    "canvas": [
+      1280,
+      1024
+    ]
+  },
+  {
+    "page": "8699",
+    "reference_sha256": "5f55dfd874f7da9df01b81fee83e3354f8d7d13a4fe1c2fbad7a3f0d7c070ab2",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "8723",
+    "reference_sha256": "0452caf601df5d12734bfa8283093d528434fc7bbc2bfb594b8b9758e84d1bd1",
+    "canvas": [
+      1280,
+      1876
+    ]
+  },
+  {
+    "page": "8734",
+    "reference_sha256": "562a20f314ea59d2ba81f99079ab7327cff966e8b1b172c4a3529a81487e5be8",
+    "canvas": [
+      1280,
+      1048
+    ]
+  },
+  {
+    "page": "8745",
+    "reference_sha256": "f7bc0a7f3d58edbd80a4956e712702c83d97183202e0a339c020d9625d560c17",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "8751",
+    "reference_sha256": "d76e4bfe1c20b2e2b07463490c0e76dee3f3bb4e889cfe8be5656b6d34df91c5",
+    "canvas": [
+      1280,
+      1989
+    ]
+  },
+  {
+    "page": "8819",
+    "reference_sha256": "211a6e1a2a5f2f71d90f69dddffe0c7c1f889d0bcdae424f77f2094737dc74bf",
+    "canvas": [
+      1280,
+      1253
+    ]
+  },
+  {
+    "page": "8846",
+    "reference_sha256": "21b1920282d343a1f2656c8508ec9bfb871e8d26bd754307631b3656d8dd224e",
+    "canvas": [
+      1280,
+      1208
+    ]
+  },
+  {
+    "page": "8905",
+    "reference_sha256": "3fed7929964d9f92632feafbfb397cb551224a5e72be832510dcca0417f445bb",
+    "canvas": [
+      1280,
+      2019
+    ]
+  },
+  {
+    "page": "8915",
+    "reference_sha256": "acf665818ff91822bb145bb54cf8c5cdad0cea1c0971612b35755a08578e6652",
+    "canvas": [
+      1280,
+      1597
+    ]
+  },
+  {
+    "page": "8949",
+    "reference_sha256": "709da0907f88447dae3c4683e7fbc1e74ce68c70793a630a2e3ff4bdf7c8187c",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "8995",
+    "reference_sha256": "a06508e26cfd5fd82e9a92b6ec3841378274c8e352f43e8d1c0e4ad54dca3f1e",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9031",
+    "reference_sha256": "cec87f2ded2612b4f99ff79f988af7b4ac8a63441aa4729db467bf93174db66e",
+    "canvas": [
+      1280,
+      1443
+    ]
+  },
+  {
+    "page": "9048",
+    "reference_sha256": "d612e07f5ee3bbed9b7dbc7bd72e967f375e40b24e2e39e6f2616b089b92fa08",
+    "canvas": [
+      1280,
+      1497
+    ]
+  },
+  {
+    "page": "9061",
+    "reference_sha256": "2a47c8d1753e91764df34068d0d54c1f79ecee3dffbaa8f5993cbaef5203918a",
+    "canvas": [
+      1280,
+      751
+    ]
+  },
+  {
+    "page": "9114",
+    "reference_sha256": "fcb1186613d2511772bcd860a8b018b23a9f4d5b40a82ed1e4159f6d0798e4a1",
+    "canvas": [
+      1280,
+      1085
+    ]
+  },
+  {
+    "page": "9139",
+    "reference_sha256": "c520ff69888a6a87fd64ad8805c51cfe7818c47ac4f1a7e5187e485833a61f63",
+    "canvas": [
+      1280,
+      1922
+    ]
+  },
+  {
+    "page": "9198",
+    "reference_sha256": "280649085b2c8123d890677b06a85bba0ed16cfedf293d669a43d41bb95ed11a",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9238",
+    "reference_sha256": "3ecafc35e9f1e9e73f499bc8c702576bcfd304128b006763bc9e970a1e09f851",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9294",
+    "reference_sha256": "7e563e4744c692ed598d750bba4dad868ecad94d635bd5e5be6667cd1695dfb7",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9326",
+    "reference_sha256": "ee822b6cc77576b27f5f745e523a7de22c59d5a3abf4f0c66d1d27b9fe8f5093",
+    "canvas": [
+      1280,
+      915
+    ]
+  },
+  {
+    "page": "9335",
+    "reference_sha256": "d7df346dd9fbb684d11d41c63b59b598dbd9ff8e275c444acbe8e173bc019f3c",
+    "canvas": [
+      1280,
+      841
+    ]
+  },
+  {
+    "page": "9412",
+    "reference_sha256": "6b0876b97ba3c1b2cb79b06ce5e372a306cbc5580ba71f73fe149f3e80def888",
+    "canvas": [
+      1280,
+      3017
+    ]
+  },
+  {
+    "page": "9422",
+    "reference_sha256": "a5665bd9654780d74c878cae44fcd389f57e1703cba4634181a925458a370eb8",
+    "canvas": [
+      1280,
+      1548
+    ]
+  },
+  {
+    "page": "9534",
+    "reference_sha256": "1e7725bf29b380d8db36bbc63773e2a5711eb41e48c122607c62ffb3b0b12012",
+    "canvas": [
+      1280,
+      2698
+    ]
+  },
+  {
+    "page": "9567",
+    "reference_sha256": "fe7bf558eac0a83dd3a76a59aee07f00f72a343b7c5b44d471693b30e4b0d305",
+    "canvas": [
+      1280,
+      1218
+    ]
+  },
+  {
+    "page": "9610",
+    "reference_sha256": "eb62c49d5e7cc0b503d6ea6ed8145cc7bd861e3684c8ddfc2f03c97786aca75f",
+    "canvas": [
+      1280,
+      1026
+    ]
+  },
+  {
+    "page": "9625",
+    "reference_sha256": "a7aa0963674253a2ea1819ba1e8e6bcd0c122ba0c3ff09392776b4764d8353d9",
+    "canvas": [
+      1280,
+      2649
+    ]
+  },
+  {
+    "page": "9655",
+    "reference_sha256": "cbaa0f09a6201459c33e82cf237ab0676ada4ea4136856b9f301b05791b1c565",
+    "canvas": [
+      1280,
+      2729
+    ]
+  },
+  {
+    "page": "9656",
+    "reference_sha256": "a25e62268c7ce92f09baa9832a5aa30d6648461b4897f7cd6727ec8278a6b064",
+    "canvas": [
+      1280,
+      1097
+    ]
+  },
+  {
+    "page": "9666",
+    "reference_sha256": "e1750d2af65cf1c6387fa66239c46eb703a9de6295bdd4cb3a392b6f3980de83",
+    "canvas": [
+      1280,
+      1965
+    ]
+  },
+  {
+    "page": "9719",
+    "reference_sha256": "f2ded3df218bfb1e75bfd8743e8e04e214d89dd75d51517ddbe40940a7a7c9e0",
+    "canvas": [
+      1280,
+      730
+    ]
+  },
+  {
+    "page": "9725",
+    "reference_sha256": "998db3545b5a0236b855d6995c7ed5b959e895b3daec13c1f7b8fc79c662acb8",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9764",
+    "reference_sha256": "0f23fd953f9e81f8fdc8466396d93c0465df8e4af0da7bdf752dd7641da46b08",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "9797",
+    "reference_sha256": "8773c6456dd71a7bac9b564ec791f0df97679ee1146e7fcb7bae866fe5902437",
+    "canvas": [
+      1280,
+      3195
+    ]
+  },
+  {
+    "page": "9842",
+    "reference_sha256": "f761ab30636ab8d8aa5618e362ba8aac10fbdd807269b8b6f984f86be136760b",
+    "canvas": [
+      1280,
+      1835
+    ]
+  },
+  {
+    "page": "9912",
+    "reference_sha256": "92be09c67c5018e3f11237088faef820e82b3c0ec8045f9d4da506c7e423f516",
+    "canvas": [
+      1280,
+      1221
+    ]
+  },
+  {
+    "page": "9944",
+    "reference_sha256": "12c559532ebec3e519273453d4e141a90fc3258d73f670af28520ae6c31b3d92",
+    "canvas": [
+      1280,
+      2914
+    ]
+  },
+  {
+    "page": "9948",
+    "reference_sha256": "4a0795cb0b65865ec20e119fdf55b0fbb5eb593d33a19352d5333970303f3c75",
+    "canvas": [
+      1280,
+      1910
+    ]
+  },
+  {
+    "page": "9950",
+    "reference_sha256": "a571258f6d54346c2674d28f9a862edede69193eee4b425803090794d98c4bba",
+    "canvas": [
+      1280,
+      2073
+    ]
+  },
+  {
+    "page": "9951",
+    "reference_sha256": "312006d48b9eef512d011f5eae0389ea7d7018b1cedcf243f3f7f7c022251a39",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10018",
+    "reference_sha256": "f044f8cb60c551853badd6160a0718b2621e7f451dec997dbc2f4c6f2c14575e",
+    "canvas": [
+      1280,
+      1206
+    ]
+  },
+  {
+    "page": "10032",
+    "reference_sha256": "56617dafd935a8c387595a36e464495a4edb4633cebb4926e8c391b0e2fba5a5",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10210",
+    "reference_sha256": "59d2b2223f68e5f198bea02a82774ed0ffd3ae1138fdbdffe1ae9e99f0012d96",
+    "canvas": [
+      1280,
+      1054
+    ]
+  },
+  {
+    "page": "10297",
+    "reference_sha256": "c049d9396b0aee80c34101de6e227700711675f60aaaa6dccfb7418ed5ea1c6e",
+    "canvas": [
+      1280,
+      1016
+    ]
+  },
+  {
+    "page": "10303",
+    "reference_sha256": "9e41bad227c99e91bac5a562030c42601ba8ce0233350536676dc9f38c229da6",
+    "canvas": [
+      1280,
+      1524
+    ]
+  },
+  {
+    "page": "10406",
+    "reference_sha256": "5b9c28bbd4847b4ed6d569ddfa24c829da77bde3c3fc3bdb49c18c70b0781633",
+    "canvas": [
+      1280,
+      2507
+    ]
+  },
+  {
+    "page": "10414",
+    "reference_sha256": "d1928f335c742a389d7904727752412b959b1eca103dfc0f20f712fcf03a0651",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10473",
+    "reference_sha256": "f9cbfabde4be8cad6028b00ae325ceec3b5da4d64b2e2e0da9b7c9904ba710d1",
+    "canvas": [
+      1280,
+      1721
+    ]
+  },
+  {
+    "page": "10486",
+    "reference_sha256": "14928c40102f7b477edf649acbd83d5c9c4100b7eb9f0944cb0e691c9571da1e",
+    "canvas": [
+      1280,
+      878
+    ]
+  },
+  {
+    "page": "10512",
+    "reference_sha256": "0d9be7aee8937da8dd61ce8fd3375b94afac993821b45783d711f50050c7772b",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10564",
+    "reference_sha256": "bbd64f63cfafd5d57c9feeb4e3b2f5ca7ac20ba4e796a96d4c251e1e6798a5ee",
+    "canvas": [
+      1280,
+      994
+    ]
+  },
+  {
+    "page": "10578",
+    "reference_sha256": "c97effe2a39d6bb63378c683a5db9b01bc0418ef876df7d32e1b73da4d0ed545",
+    "canvas": [
+      1280,
+      1419
+    ]
+  },
+  {
+    "page": "10582",
+    "reference_sha256": "deda3e524dfbee39f1ff10e358b15b986f032f70fdff439ba6ef5f31e6cb85ab",
+    "canvas": [
+      1280,
+      1309
+    ]
+  },
+  {
+    "page": "10612",
+    "reference_sha256": "a40d1031d3ef71de7104b58aa95110af1d3add4467607d4f232ee3c5f1a4ee71",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10642",
+    "reference_sha256": "ac8dae6e3cbf5894c932ebf76f01baa48d7c4a2fbef4cba8e44ae9abde5800ce",
+    "canvas": [
+      1280,
+      2236
+    ]
+  },
+  {
+    "page": "10668",
+    "reference_sha256": "aa271eb5657343901aa0af4120579aa5ab19db165d332d409ac706846784f5dc",
+    "canvas": [
+      1280,
+      835
+    ]
+  },
+  {
+    "page": "10676",
+    "reference_sha256": "b59757a27a91f81ed3ec1c9ce2eeef25b053c549c2c86f5e7f33208736a66e4f",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "10679",
+    "reference_sha256": "597ef486b18138ac6bacadefc6d6de41e63e5a37a8d4faa3bdc5657f6910f204",
+    "canvas": [
+      1280,
+      1501
+    ]
+  },
+  {
+    "page": "10685",
+    "reference_sha256": "e4ee0ada6d6852e9ae18d658bfc7eb9b7ae708215a07896d9d90d0da8ddb348f",
+    "canvas": [
+      1280,
+      2116
+    ]
+  },
+  {
+    "page": "10691",
+    "reference_sha256": "10f338cf0a7a8adfc684c2703a0bee55c5adfe76e30315236273ce3de60c4f5a",
+    "canvas": [
+      1280,
+      1003
+    ]
+  },
+  {
+    "page": "10787",
+    "reference_sha256": "67a6eb32979cb8dce4de9b1b2d04a8a044eb55b34d39e4bc8e62aea15c34a814",
+    "canvas": [
+      1280,
+      912
+    ]
+  },
+  {
+    "page": "10792",
+    "reference_sha256": "2163a9f8a13738e52293222c73e388043d217003af41f6ec7af76e2ddfb53fbc",
+    "canvas": [
+      1280,
+      1317
+    ]
+  },
+  {
+    "page": "10824",
+    "reference_sha256": "e2a3dde1d6f0353460fb4089e0b1016a07a9cc0a20150b3741369a9a02a53a0c",
+    "canvas": [
+      1280,
+      785
+    ]
+  },
+  {
+    "page": "10848",
+    "reference_sha256": "8ab4b258bb8d4f4078cb54bdb58816e969d9b342b53e58ceea5f18fb0efa9479",
+    "canvas": [
+      1280,
+      1322
+    ]
+  },
+  {
+    "page": "10881",
+    "reference_sha256": "72807d19972e7e1f4ac92b9df04b37de29af545291d828c56ad15722bad78c72",
+    "canvas": [
+      1280,
+      1227
+    ]
+  },
+  {
+    "page": "10885",
+    "reference_sha256": "2404886064f5f01f953d7e633b99a665a0fb11c96fdb9b4b1367ae5282f8f431",
+    "canvas": [
+      1280,
+      1283
+    ]
+  },
+  {
+    "page": "10903",
+    "reference_sha256": "5e7eac40f72ce068e712de92bbbecf5fd9de3d4b86285751f476185dd6081473",
+    "canvas": [
+      1280,
+      918
+    ]
+  },
+  {
+    "page": "10920",
+    "reference_sha256": "1f4bdd5f1c265653607b253f7e8f4a9963c8ef94e16def096af43b21cbbb1ac0",
+    "canvas": [
+      1280,
+      1264
+    ]
+  },
+  {
+    "page": "10921",
+    "reference_sha256": "7812fd46a5687a6dbc0a78094bacc708592d6311dc455e23845c25d9704a0492",
+    "canvas": [
+      1280,
+      1244
+    ]
+  },
+  {
+    "page": "10942",
+    "reference_sha256": "d7a5eae09b2a345060d6a0e1e6c9a952c70c3cd6db8afadbb7f9e72eb87ce749",
+    "canvas": [
+      1280,
+      1677
+    ]
+  },
+  {
+    "page": "10955",
+    "reference_sha256": "d9b5de4c8cb7453aac1e9ae0e5baec11564699864ef47370dd69f1874618620a",
+    "canvas": [
+      1280,
+      1671
+    ]
+  },
+  {
+    "page": "11024",
+    "reference_sha256": "768ad5c90ab1c1156437ab8623077368f06434d6dddf4840417266c42c0b9eec",
+    "canvas": [
+      1280,
+      1982
+    ]
+  },
+  {
+    "page": "11059",
+    "reference_sha256": "5d44f271a70e3c6a88fd118892c4d15e30d3b69d255521d615683da596b5a358",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11069",
+    "reference_sha256": "08aaa124a1b2e337bd76dbaf71287ef5384dc2d0dc556589660047bc3960aa29",
+    "canvas": [
+      1280,
+      1693
+    ]
+  },
+  {
+    "page": "11094",
+    "reference_sha256": "621e3e677bf5c4d37c4a9fa175a17cdcfa885cf9c810f9589ba8e93301a73103",
+    "canvas": [
+      1280,
+      1453
+    ]
+  },
+  {
+    "page": "11139",
+    "reference_sha256": "776a2623bb3d753ef45b5fb9089132eff6d5671fefa9713775ec2e983751fc14",
+    "canvas": [
+      1304,
+      1958
+    ]
+  },
+  {
+    "page": "11202",
+    "reference_sha256": "129521e90807a8a6d7f79a1ac2b4fd4ee268e1bcccaa76b140c6d8d6592d75d7",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11223",
+    "reference_sha256": "28d9ad80995181bb54362fc1ed5513651dce30017152339eb508c5aa614d8800",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11305",
+    "reference_sha256": "11636a60dd4aefd63575906e1e5c4684f67b26bff020c16dbf2efc0352f09717",
+    "canvas": [
+      1280,
+      2389
+    ]
+  },
+  {
+    "page": "11306",
+    "reference_sha256": "05be679cc26dfea286abf7d75ecf627f88474608b849692b820193930f0681b4",
+    "canvas": [
+      1280,
+      2335
+    ]
+  },
+  {
+    "page": "11384",
+    "reference_sha256": "99de820bdd06ee8cc73e57fff1135e8a8b2b8916823aff277516019c81aaac13",
+    "canvas": [
+      1280,
+      1541
+    ]
+  },
+  {
+    "page": "11434",
+    "reference_sha256": "607cc7ecc43fa282903d4d33c6e09d6dcd44c9fe6fcbfb68ced4cae6c79f0066",
+    "canvas": [
+      1280,
+      2339
+    ]
+  },
+  {
+    "page": "11465",
+    "reference_sha256": "c68cfb66b7aceb8b6caf03e4b60e83869d5b1dd9a9050ae25e0f3c36a17c5c31",
+    "canvas": [
+      1280,
+      1884
+    ]
+  },
+  {
+    "page": "11489",
+    "reference_sha256": "2aab83c9ff383b1e530810836ff2af689be37fd1cd5101aa7e00990d3dfddae3",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11505",
+    "reference_sha256": "c2e2ef6b8f8b1353db1915886c1e6096ee9911312f5e0795e5ffcce6354d2eea",
+    "canvas": [
+      1280,
+      2176
+    ]
+  },
+  {
+    "page": "11534",
+    "reference_sha256": "9d4c3907cb1a99632e4998a6ac00c983429e37ca8d5729a94aa359773e46388b",
+    "canvas": [
+      1280,
+      1498
+    ]
+  },
+  {
+    "page": "11583",
+    "reference_sha256": "dd2c443e9d2097417fccbb61a437cd5d62714816aa87bae3525f1a5f103b199a",
+    "canvas": [
+      1280,
+      1196
+    ]
+  },
+  {
+    "page": "11592",
+    "reference_sha256": "f8df9c9f6d8b2f8a7e6d169d7c9052eb20a921ff497186238edbf402ba4699e7",
+    "canvas": [
+      1280,
+      1579
+    ]
+  },
+  {
+    "page": "11625",
+    "reference_sha256": "666765a113f61e90baf943bb0db4b622c0995b2865cfe2acc3817b78889ca0bd",
+    "canvas": [
+      1280,
+      2592
+    ]
+  },
+  {
+    "page": "11679",
+    "reference_sha256": "c1459666e6f802feb04022d7cb45cf2b637b3604f319e48cc2175fafaa40dab5",
+    "canvas": [
+      1280,
+      2541
+    ]
+  },
+  {
+    "page": "11699",
+    "reference_sha256": "65b0a0d9a3fd8963d495ef5fe0f2c3d572a6560516737cc1aab7af6277a90508",
+    "canvas": [
+      1280,
+      761
+    ]
+  },
+  {
+    "page": "11704",
+    "reference_sha256": "70d0256f522294df853faf67eb51720692eec6b471b7050d56d34ba4d4d335de",
+    "canvas": [
+      1280,
+      2327
+    ]
+  },
+  {
+    "page": "11707",
+    "reference_sha256": "8a6fb8c1a12ee96c246b1105e3d94a5e2ecca56a5fa0bbdfa58edeaa0a281118",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11710",
+    "reference_sha256": "d180ecc3379a4864660bb130e21edcfd4ce28f6524f1da5d34eb9169c206a036",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "11791",
+    "reference_sha256": "ac36c8fa89a7bf72a8eab2bc56e1435f1f88468f457ce2ad1f9d6b9365f156e3",
+    "canvas": [
+      1280,
+      2692
+    ]
+  },
+  {
+    "page": "11792",
+    "reference_sha256": "cf78661cb5ef35f3865291faa214593a33c780e26238bb2ec1c90c8eb6e35f99",
+    "canvas": [
+      1280,
+      2065
+    ]
+  },
+  {
+    "page": "11825",
+    "reference_sha256": "1ba582af0edcdc436d187cdbea8965498c5a8ab54bb62091db8ac6440e03f656",
+    "canvas": [
+      1280,
+      1231
+    ]
+  },
+  {
+    "page": "11859",
+    "reference_sha256": "9f64919b10718f7a9aaa2039bf0165ff9d1459707adce80568043ad80c56cd18",
+    "canvas": [
+      1280,
+      1752
+    ]
+  },
+  {
+    "page": "11937",
+    "reference_sha256": "7b5ae6a04ddb1abce3bb721f2674a465d2320ab7c5379d32382cb8c90fb2fd84",
+    "canvas": [
+      1280,
+      1390
+    ]
+  },
+  {
+    "page": "11979",
+    "reference_sha256": "f5784dc93a64cccfe5208910f9f5c3cd06848478d2311abfeb101443e89d52c4",
+    "canvas": [
+      1280,
+      1987
+    ]
+  },
+  {
+    "page": "11984",
+    "reference_sha256": "a60c3711bb2c0228c0626e70cf4e10efa58b3fcb536f7de1c436fec27e0c34ff",
+    "canvas": [
+      1280,
+      2748
+    ]
+  },
+  {
+    "page": "11988",
+    "reference_sha256": "a9764fb30873ad9f8c95038f8d54057068962502acf62d69b271c5263eee409f",
+    "canvas": [
+      1280,
+      1328
+    ]
+  },
+  {
+    "page": "12024",
+    "reference_sha256": "935fcbb1f6d8983439876ef8a4fa86c9e01f308a4b93c7df5b7b786571780af9",
+    "canvas": [
+      1280,
+      1793
+    ]
+  },
+  {
+    "page": "12058",
+    "reference_sha256": "eedac40b48c3a6e66300281aa60597eb698329dedb570f5cd1b30ab4a1cad364",
+    "canvas": [
+      1280,
+      751
+    ]
+  },
+  {
+    "page": "12121",
+    "reference_sha256": "a8c2fcaa036c22211a2db9e58b62c0b4056f9263cb189ecd1a6f5652d30e397b",
+    "canvas": [
+      1280,
+      1349
+    ]
+  },
+  {
+    "page": "12138",
+    "reference_sha256": "8d22abc8576d96820cfac3e6711620e92a21a0a9188b7da4606cfbc9558280df",
+    "canvas": [
+      1280,
+      1496
+    ]
+  },
+  {
+    "page": "12142",
+    "reference_sha256": "dd7f69da7f8038a724d60d666efcab69e5f91c234f5a1d1047d9325897d6cdf4",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "12144",
+    "reference_sha256": "291ace5e5ecfef05374e8969c17a208d23c41251fb8e51715e504b140936a270",
+    "canvas": [
+      1280,
+      2198
+    ]
+  },
+  {
+    "page": "12166",
+    "reference_sha256": "024fa4146056136d6d1ea559db89b8e0b1e329f9115562a6bd34869010dc4147",
+    "canvas": [
+      1280,
+      2896
+    ]
+  },
+  {
+    "page": "12192",
+    "reference_sha256": "856b4f0b6143539413286c92f1945ff1cbc4499eb7b1c0134810b90b9a545f34",
+    "canvas": [
+      1280,
+      2587
+    ]
+  },
+  {
+    "page": "12230",
+    "reference_sha256": "85619802735084a65d928618751d234b4d3c7740ccf5b491d6343b87e422d562",
+    "canvas": [
+      1280,
+      870
+    ]
+  },
+  {
+    "page": "12232",
+    "reference_sha256": "41e25e45a8b87aa937fbb79ee1b3d6909950c7644ad0969892a5c48149389044",
+    "canvas": [
+      1280,
+      779
+    ]
+  },
+  {
+    "page": "12256",
+    "reference_sha256": "6bbfee9f559932e223c74e761b2e2255d9ffd4e9fbb2c54b038c3ac527078b80",
+    "canvas": [
+      1280,
+      1113
+    ]
+  },
+  {
+    "page": "12259",
+    "reference_sha256": "d65f4a2a2eb2d3990e8604a35b5d6df206bd1099d9aa213e3c3a42c35557f004",
+    "canvas": [
+      1280,
+      1199
+    ]
+  },
+  {
+    "page": "12260",
+    "reference_sha256": "76b030cb585b74264e4ee4282179fd1dc974913366b0ed4ba0355ed2cde63855",
+    "canvas": [
+      1280,
+      967
+    ]
+  },
+  {
+    "page": "12424",
+    "reference_sha256": "b8917ed3a1935746e480633d7d2f3a0ee6a3fe9f555ac185f1a98cbdd7fc20ec",
+    "canvas": [
+      1280,
+      2445
+    ]
+  },
+  {
+    "page": "12427",
+    "reference_sha256": "62b2686b1d75637370504c24baef6d9ca3bc35ced7db980d0bbc217d90bf1df1",
+    "canvas": [
+      1280,
+      2465
+    ]
+  },
+  {
+    "page": "12508",
+    "reference_sha256": "4385faeef08f2dda80ca888fd1567397d79ce0875811fdf4f8676eb72c31ac2e",
+    "canvas": [
+      1280,
+      1131
+    ]
+  },
+  {
+    "page": "12633",
+    "reference_sha256": "18e7b01ee0e486879d1edc9b58123a9fe8925f6e660679375af8325c817b8282",
+    "canvas": [
+      1280,
+      2006
+    ]
+  },
+  {
+    "page": "12634",
+    "reference_sha256": "689af6752209f60cb070a3bbbb74178ba45acd6d330fe5481592482e0362f9a2",
+    "canvas": [
+      1280,
+      2298
+    ]
+  },
+  {
+    "page": "12650",
+    "reference_sha256": "d4ef2207fd7ee0d3851dfbbdb9faf0b2aee5cea4e01615e1ca2971ed1f649355",
+    "canvas": [
+      1280,
+      2017
+    ]
+  },
+  {
+    "page": "12730",
+    "reference_sha256": "907e457607194698606d8de3058160ce5f05d61c4dc5441742e0e51ad8271ead",
+    "canvas": [
+      1280,
+      1138
+    ]
+  },
+  {
+    "page": "12805",
+    "reference_sha256": "8f00becdb2143ed4e4de8503cfed6deafa3a6d953f540e3ecc23d4f28c973fd6",
+    "canvas": [
+      1280,
+      1827
+    ]
+  },
+  {
+    "page": "12877",
+    "reference_sha256": "042574950a8037a21757d91532e02767228704d1d10db1248e66c5333d68d9ed",
+    "canvas": [
+      1280,
+      1263
+    ]
+  },
+  {
+    "page": "12908",
+    "reference_sha256": "0afdf4d301afc50cfb45df9785754976ec9a568d20754f2f175b4b95f148a68c",
+    "canvas": [
+      1280,
+      1139
+    ]
+  },
+  {
+    "page": "12910",
+    "reference_sha256": "7af6c0f5edb7e471452c9dd628b0042c8d78a38768d547eb2404d6cc6ea44f03",
+    "canvas": [
+      1280,
+      1526
+    ]
+  },
+  {
+    "page": "12921",
+    "reference_sha256": "9ce0152711451f2cb1ea353cc1f127c5b6a04ba110efc5ead1e2affe78afedce",
+    "canvas": [
+      1280,
+      1223
+    ]
+  },
+  {
+    "page": "12943",
+    "reference_sha256": "d803d1c8a08125d995122d867ffc47ff4b306720f047b3a0284ce2ef0561fd7b",
+    "canvas": [
+      1280,
+      1864
+    ]
+  },
+  {
+    "page": "12961",
+    "reference_sha256": "c1728fbfdafde968e241b185c6ba13292b35c01f2a65ca661780449ea24ae678",
+    "canvas": [
+      1280,
+      1794
+    ]
+  },
+  {
+    "page": "12980",
+    "reference_sha256": "b23df82d07b9de3c6559ebb0b228647fe60bc714eeeded3c8218b9e27d5c3b06",
+    "canvas": [
+      1280,
+      1644
+    ]
+  },
+  {
+    "page": "13004",
+    "reference_sha256": "4487ebea9ba711ce28bdbbabb6081fe8912c584dc604bd3b41accbe88f93e113",
+    "canvas": [
+      1280,
+      896
+    ]
+  },
+  {
+    "page": "13033",
+    "reference_sha256": "2b3e28369018e1dd8cafb1ae6096cf65f1d3a36d2ceecbce220ceedd5211b72f",
+    "canvas": [
+      1280,
+      1593
+    ]
+  },
+  {
+    "page": "13166",
+    "reference_sha256": "0b963557f02779189f507acd36c331c233a94097da10684a73f823278c19abab",
+    "canvas": [
+      1280,
+      1248
+    ]
+  },
+  {
+    "page": "13195",
+    "reference_sha256": "c4c43c35431ea5908ac5ce66b46850b671b636fc9dddd8d4eee2e60c77974b84",
+    "canvas": [
+      1280,
+      889
+    ]
+  },
+  {
+    "page": "13207",
+    "reference_sha256": "59255336840757d9d37d37f242a630de5a9002f42f546bd36df559547edafc89",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13211",
+    "reference_sha256": "b7c4ad93abddefe5c82da924edb74eb6569ba0f8a1714c4c45713cc4b625663f",
+    "canvas": [
+      1280,
+      3157
+    ]
+  },
+  {
+    "page": "13283",
+    "reference_sha256": "d5b3ded8a0b7c5ecc6cba891ad90938171a276ade1856c37100ef2c1302c9522",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13289",
+    "reference_sha256": "caac19a16b288b764b0ba772548ca035f2a9adfe5b0ec5cedebc84f8188c0900",
+    "canvas": [
+      1295,
+      2164
+    ]
+  },
+  {
+    "page": "13293",
+    "reference_sha256": "928c29e384530700952623bc8d579e036bbfb5e5f953923696ce7c4e320eee79",
+    "canvas": [
+      1280,
+      807
+    ]
+  },
+  {
+    "page": "13296",
+    "reference_sha256": "11d54b2430fa738532d650399b26336bc0ace36965e7d9c6c71e851e4a8143d5",
+    "canvas": [
+      1280,
+      2499
+    ]
+  },
+  {
+    "page": "13302",
+    "reference_sha256": "4b5e332c4813598a792fe36f99055dccea3823ee1fb031cef0536080a9414be2",
+    "canvas": [
+      1280,
+      1026
+    ]
+  },
+  {
+    "page": "13312",
+    "reference_sha256": "f95eeda6f032d897e6611fa37ce67a52932d3e36561beafdb058eae17b57a572",
+    "canvas": [
+      1280,
+      801
+    ]
+  },
+  {
+    "page": "13365",
+    "reference_sha256": "f8f8949dcaab6eb02be6bd11db5f29568053915d392470af3b31eb5d2ff51d99",
+    "canvas": [
+      1280,
+      2086
+    ]
+  },
+  {
+    "page": "13412",
+    "reference_sha256": "9399b3596fb8db98b936fd55aa5ee2d105bab28002bf04a3bb7cc1160cdcb378",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13467",
+    "reference_sha256": "e66393a96276420c8079e530a3f9b0fdc4e8b477378c437009ecdf22b4be5e3b",
+    "canvas": [
+      1280,
+      1171
+    ]
+  },
+  {
+    "page": "13470",
+    "reference_sha256": "bcb02436baed6c9ac753ea857e94e6122b3b9b99c3989d88ce1ecb2c71061277",
+    "canvas": [
+      1280,
+      1392
+    ]
+  },
+  {
+    "page": "13504",
+    "reference_sha256": "c142afff454a93e5a2da647c355c6685b7214b28501fafee7eb921e9e70d1d89",
+    "canvas": [
+      1280,
+      2663
+    ]
+  },
+  {
+    "page": "13506",
+    "reference_sha256": "45e8b01b3507507591b560298c60566c1107caecb225d25416499046d8f1c248",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13545",
+    "reference_sha256": "8c93f84d03eec8c6ee17aadaa5457dcae4896e56054620b13d7f924ccebef3c1",
+    "canvas": [
+      1280,
+      2344
+    ]
+  },
+  {
+    "page": "13547",
+    "reference_sha256": "9130a95f5b205429f5c104ffdb814b97ed24ea53f66b8a31093aaeb3485e57fe",
+    "canvas": [
+      1280,
+      1594
+    ]
+  },
+  {
+    "page": "13579",
+    "reference_sha256": "97c57bd9ecd073298330b39acafd66f4195e29288b064a7619f9e132a7f04659",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13625",
+    "reference_sha256": "7f374e1e03fce8565b82fef4dba6897d2f4116ccdbe4f9a9ac786f6460977345",
+    "canvas": [
+      1280,
+      1566
+    ]
+  },
+  {
+    "page": "13657",
+    "reference_sha256": "45b1f821515da4330eee2eb7a1a08f6cbcdcd0681cc6ad2090fe27d9a42f5bed",
+    "canvas": [
+      1280,
+      1740
+    ]
+  },
+  {
+    "page": "13665",
+    "reference_sha256": "ce8533abd8d6826ea056864edd362e99ba81c8907844b7d042188122479eac74",
+    "canvas": [
+      1280,
+      1372
+    ]
+  },
+  {
+    "page": "13692",
+    "reference_sha256": "eae1c57e55622129f259d0f5b57e92d8321d8e1e56e2fb8261f855372f5ad318",
+    "canvas": [
+      1280,
+      1594
+    ]
+  },
+  {
+    "page": "13734",
+    "reference_sha256": "7ebee3391902d1f3b29335a8707a147b9f7a1a43c22fc0754f499051c4b5c77d",
+    "canvas": [
+      1280,
+      2814
+    ]
+  },
+  {
+    "page": "13735",
+    "reference_sha256": "2daaef02939f8fe73216b85adac8a79a421484e8f0a9fee451a0a3025f7ff100",
+    "canvas": [
+      1295,
+      720
+    ]
+  },
+  {
+    "page": "13737",
+    "reference_sha256": "5f6fc43eb1f5b25312d0c491a1b99572209c420d5b8f82971d25be5258b8d9f0",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13753",
+    "reference_sha256": "4d0727ff7d56cd75d8f6787822fb6fe4c74637b8fe1c3fe873c3df46ea86c1f8",
+    "canvas": [
+      1280,
+      2195
+    ]
+  },
+  {
+    "page": "13765",
+    "reference_sha256": "59b783c5a242e145c7ced680c171b6f28d5ec0c9790a753d78e094f2b9eda8c8",
+    "canvas": [
+      1280,
+      1822
+    ]
+  },
+  {
+    "page": "13772",
+    "reference_sha256": "462807fa4aeea564af73a606c0c004ce39e3db3df3d86ddee1b87cc137545b17",
+    "canvas": [
+      1280,
+      2353
+    ]
+  },
+  {
+    "page": "13775",
+    "reference_sha256": "1710f6d368099ba3d2ce58c2d6713c34e5b6230d3512e7721ac27b8e16b4e11a",
+    "canvas": [
+      1280,
+      724
+    ]
+  },
+  {
+    "page": "13776",
+    "reference_sha256": "dac40d06ed91ee39621092affe11df240f393ffd2fb3da1170c6a1860d0c5afc",
+    "canvas": [
+      1280,
+      980
+    ]
+  },
+  {
+    "page": "13863",
+    "reference_sha256": "d7d045989a17f62f37c4da6adfbdb91a96cc59ed8c53299885e085ddad76d7f6",
+    "canvas": [
+      1280,
+      1387
+    ]
+  },
+  {
+    "page": "13872",
+    "reference_sha256": "f8ecb2ee844731ba5b808e69ef00095f01b547eb99b54a250edff6bff81f0906",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13879",
+    "reference_sha256": "44a16d2d10af4e4002792a2f06df22414e5b990c38ce063e7c795e8cdcb81017",
+    "canvas": [
+      1280,
+      1904
+    ]
+  },
+  {
+    "page": "13880",
+    "reference_sha256": "ea5a4b4540aaaf4f752508c1156872d77bd264cb78b3a7ffac4fcf280f6ec9e4",
+    "canvas": [
+      1280,
+      866
+    ]
+  },
+  {
+    "page": "13935",
+    "reference_sha256": "4702a9400952311ac451950d7e720a2b8a574ed08a67d1bf98091a3220dfeeba",
+    "canvas": [
+      1280,
+      2032
+    ]
+  },
+  {
+    "page": "13945",
+    "reference_sha256": "125d531beba955437b0fda1f8d67713ed92e55c9e04ebbc471c928dec8c9bcbd",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "13999",
+    "reference_sha256": "ed28936425cca5815cadefb3e67a53b28385e7e7cf526b3f9bd48762706784d6",
+    "canvas": [
+      1280,
+      3204
+    ]
+  },
+  {
+    "page": "14021",
+    "reference_sha256": "077ea55fbce7b287771fe0b5723a6f283be67344e620662a4b644f4821775176",
+    "canvas": [
+      1280,
+      1652
+    ]
+  },
+  {
+    "page": "14026",
+    "reference_sha256": "60febdf6f9fdc0f1d2c2b02545529785eb6ade8bfc1682600ef5ff6860de38c0",
+    "canvas": [
+      1280,
+      1812
+    ]
+  },
+  {
+    "page": "14065",
+    "reference_sha256": "4c8303cfc4a6dd115dbe3cb3537ebabbe1cec561c135bfb97fd67ff9bfc9c0cf",
+    "canvas": [
+      1280,
+      2780
+    ]
+  },
+  {
+    "page": "14080",
+    "reference_sha256": "287f26e46afd025ecc81d6964f8b4f0644b5e2ffbb7de9ffa409d7d56ba88e68",
+    "canvas": [
+      1280,
+      980
+    ]
+  },
+  {
+    "page": "14103",
+    "reference_sha256": "4f3a9cba321349cc40b1d9b2f3e19de1cbb312f1ab2678e3b691dbe8f575efec",
+    "canvas": [
+      1280,
+      1297
+    ]
+  },
+  {
+    "page": "14109",
+    "reference_sha256": "94fdeb81ed972b1f009d2bce0e748eab6a22b2d64eacc803b102c46245ba802d",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "14154",
+    "reference_sha256": "854f26babd9cc7fbb0f2c1a98ad3c419b83874e676583562142ff0b092bf60d5",
+    "canvas": [
+      1280,
+      1973
+    ]
+  },
+  {
+    "page": "14247",
+    "reference_sha256": "3249f8d4338aa1f4466b41570d5ca1e25c078ac1fdb9dafee3bc602f9f994ba8",
+    "canvas": [
+      1280,
+      1431
+    ]
+  },
+  {
+    "page": "14255",
+    "reference_sha256": "dd8c958499c65e9414ca7d2184f7fd4c137495786a37984931419d8fc08db2f7",
+    "canvas": [
+      1280,
+      2010
+    ]
+  },
+  {
+    "page": "14268",
+    "reference_sha256": "459f12d4b5cbf930c0b53a98905587b0766371b64a69a0be6e0d747be3cc1683",
+    "canvas": [
+      1280,
+      2172
+    ]
+  },
+  {
+    "page": "14289",
+    "reference_sha256": "afd771db5c2ab3b52c036b45e691a0d587279857601e0d912c8571399ec5bb05",
+    "canvas": [
+      1280,
+      1296
+    ]
+  },
+  {
+    "page": "14328",
+    "reference_sha256": "6bb4061704edbe94b12aa0e25e7091d8ace36bc9f88d88e2599b42df1019e47c",
+    "canvas": [
+      1280,
+      3328
+    ]
+  },
+  {
+    "page": "14347",
+    "reference_sha256": "a441086e667f73f189a8dfe5593fea0cd47851a54a32c5e3af15fc708356f4f4",
+    "canvas": [
+      1280,
+      2624
+    ]
+  },
+  {
+    "page": "14378",
+    "reference_sha256": "a29717af95eeb2f87d133167020617a0450210a7b2d3bc94db29f739a491ceb2",
+    "canvas": [
+      1280,
+      1308
+    ]
+  },
+  {
+    "page": "14423",
+    "reference_sha256": "a5036714f7ca0e39e846f4e136d24c91d5ffcc9072f8a448a29c5234f02b206c",
+    "canvas": [
+      1280,
+      2251
+    ]
+  },
+  {
+    "page": "14484",
+    "reference_sha256": "6c55fa05c04430b076238fe294fe4bc49c5366208f6b46290e739c6cfc362bf0",
+    "canvas": [
+      1280,
+      1172
+    ]
+  },
+  {
+    "page": "14558",
+    "reference_sha256": "28d4aad4014ad9a11271ed2f751a192be0aac3d438d0ae860f4e31971f3e1434",
+    "canvas": [
+      1280,
+      805
+    ]
+  },
+  {
+    "page": "14697",
+    "reference_sha256": "c0d68befef3736b3fe8676614f402580a7c2ecc514d86e85e108d1b5f4d1085a",
+    "canvas": [
+      1280,
+      2466
+    ]
+  },
+  {
+    "page": "14731",
+    "reference_sha256": "5251880a29979959c0935039712bcca020ef1e412ae5f13392eb4eb093079a22",
+    "canvas": [
+      1280,
+      1239
+    ]
+  },
+  {
+    "page": "14781",
+    "reference_sha256": "3ab025e05880c7353552e61a111f026a3a53fafdba3eecd2e8d0eb9677ce3aee",
+    "canvas": [
+      1280,
+      780
+    ]
+  },
+  {
+    "page": "14854",
+    "reference_sha256": "cf779edd1bf3306fd6846ee4eeb9bd4ae9f47858824d90417b5c2ad0dc869fa9",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "14881",
+    "reference_sha256": "e1ac3fa18a638594c33fe502c5706b260868faac40d9b5e53882a59ea656d31a",
+    "canvas": [
+      1280,
+      830
+    ]
+  },
+  {
+    "page": "14886",
+    "reference_sha256": "4785d639e827efe76c603dc9561cdeaf8ae88024420eda48d70965818ff87874",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "14919",
+    "reference_sha256": "b1242447f0e81a630c0c9ff04f24425628c3246f2a341f0b8c21bcc206512899",
+    "canvas": [
+      1280,
+      1077
+    ]
+  },
+  {
+    "page": "14923",
+    "reference_sha256": "deb3a61fda90661ceeb9ce294c1f6a2dad74a960d524ddec0727f624a58c73e9",
+    "canvas": [
+      1280,
+      1593
+    ]
+  },
+  {
+    "page": "14948",
+    "reference_sha256": "16da51e2436cb2eb15a277a79cb64d4a50e17c3e6848b25f8f84ace2ff404e48",
+    "canvas": [
+      1280,
+      2470
+    ]
+  },
+  {
+    "page": "14951",
+    "reference_sha256": "92e63f0411c44004dbede5ffe940cdad7cbeb48d024cd2cc94fbd2a799baf9ce",
+    "canvas": [
+      1280,
+      1808
+    ]
+  },
+  {
+    "page": "14957",
+    "reference_sha256": "ac6615c0b7c395a3b7e8a021ec20e1a3915609a1554b5657cdb816d39400c676",
+    "canvas": [
+      1280,
+      2876
+    ]
+  },
+  {
+    "page": "15265",
+    "reference_sha256": "df2786111816132478ea50c00f4cc12e764b9f8ab10db124d2696e43ce50557e",
+    "canvas": [
+      1280,
+      1895
+    ]
+  },
+  {
+    "page": "15346",
+    "reference_sha256": "acae8d2d072c8022401bef2ad22f08e25f2cb712bd421440ce8fea15e323d66a",
+    "canvas": [
+      1280,
+      1048
+    ]
+  },
+  {
+    "page": "15385",
+    "reference_sha256": "6a51fa0f36d598491663be717845f4f8033a3ae7b0d45baec47741d528e47c25",
+    "canvas": [
+      1280,
+      2516
+    ]
+  },
+  {
+    "page": "15487",
+    "reference_sha256": "7b57d0649cab9912fb81dad3d5962aaaa1b5f8aa89d8d3e48d7ba9e5fce036ac",
+    "canvas": [
+      1280,
+      2691
+    ]
+  },
+  {
+    "page": "15601",
+    "reference_sha256": "fb611e7f0f60e21ec77101856ab831b89afece9ae37067868a6c7703fb5bd69a",
+    "canvas": [
+      1280,
+      1236
+    ]
+  },
+  {
+    "page": "15621",
+    "reference_sha256": "3d5e310a5380a49c3f356cf025c1baa36a205dbee6a340a7e997311b54908086",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "15659",
+    "reference_sha256": "456974ab327228e72e00e2f680a1e0222d76c1bd5e4c3e6a865251a9978d2f51",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "15689",
+    "reference_sha256": "a5c95f0d4c11b80bee3888444538aa25e8931a005830d950ccec604780fb635d",
+    "canvas": [
+      1280,
+      2439
+    ]
+  },
+  {
+    "page": "15713",
+    "reference_sha256": "2e33d32415896b3423b283bc4e56ef05b3aadf9300a7bb938f0c123f7544ad11",
+    "canvas": [
+      1280,
+      1086
+    ]
+  },
+  {
+    "page": "15724",
+    "reference_sha256": "c673ca4276ea958baa643fb282905844ca98a3c2139714cd152285a825271d61",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "15741",
+    "reference_sha256": "37a264d8468655b786c05baf1e1088851e079f04ae83ebc0d87c642abaedc63c",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "15788",
+    "reference_sha256": "5261e3569c38e29780e9778204a545d1873c18b79084a98adf2ce0925bf1bca8",
+    "canvas": [
+      1280,
+      1028
+    ]
+  },
+  {
+    "page": "15845",
+    "reference_sha256": "13e13f76bbe5ba3d3debc68992f2bc6905b1163b1754755c63adea72196a7151",
+    "canvas": [
+      1280,
+      1264
+    ]
+  },
+  {
+    "page": "15861",
+    "reference_sha256": "5652391d312c4c61172851dd74199fcafbfbfaa9f86993ee5c4c9e82d3d24430",
+    "canvas": [
+      1280,
+      2122
+    ]
+  },
+  {
+    "page": "15864",
+    "reference_sha256": "acbfd84c19619a3667510682ef01ff9d7919ac210a7d6cffed7dd6fa3b01bfde",
+    "canvas": [
+      1280,
+      1208
+    ]
+  },
+  {
+    "page": "15915",
+    "reference_sha256": "e3ff197e748f77679ac36b0d315108e1a6c824f68dc57f8e6029b4eba5f6d1b3",
+    "canvas": [
+      1280,
+      720
+    ]
+  },
+  {
+    "page": "15954",
+    "reference_sha256": "1fde8c9fdce50b9e33bd4f149b0afed6b398ec08e315fb4a563d17d514d859f8",
+    "canvas": [
+      1280,
+      1656
+    ]
+  },
+  {
+    "page": "15971",
+    "reference_sha256": "c22ed4bc8c6853ae46f155e69b38dd747185a88b252bd67da65245c4b88f3dd1",
+    "canvas": [
+      1280,
+      1098
+    ]
+  },
+  {
+    "page": "16032",
+    "reference_sha256": "5a9124ab7d33a709dc469eef69ea18eeb94aff6a70dcc67f65163ae29cf00364",
+    "canvas": [
+      1280,
+      891
+    ]
+  },
+  {
+    "page": "16150",
+    "reference_sha256": "12fe560f7c37574077df4061fa29ba1b4172c47d0f4cd21d642d1c30024cf1b9",
+    "canvas": [
+      1280,
+      802
+    ]
+  },
+  {
+    "page": "16201",
+    "reference_sha256": "8c938d1c4104e1122d7b1d6577667723842978716abefb761ec46463812a00d7",
+    "canvas": [
+      1280,
+      887
+    ]
+  },
+  {
+    "page": "16401",
+    "reference_sha256": "5e267c82f303f92e9f0a8b03ca025ed8690beef442af3778071d8b2eeb5f0ebb",
+    "canvas": [
+      1280,
+      1803
+    ]
+  },
+  {
+    "page": "16461",
+    "reference_sha256": "8475794ea19384be5cb103125deccd72c5654b34496581fe4200a21c147f515c",
+    "canvas": [
+      1280,
+      1646
+    ]
+  },
+  {
+    "page": "16490",
+    "reference_sha256": "d3f2524457cc41db74ec8d092a404321b3ee58a134b4602ef17913ae2e9eefe1",
+    "canvas": [
+      1280,
+      1297
+    ]
+  },
+  {
+    "page": "16499",
+    "reference_sha256": "a2c5b2da83a698077173266b27bb121a77b9cd751a7d563bb9474c94d56b23fe",
+    "canvas": [
+      1280,
+      1749
+    ]
+  },
+  {
+    "page": "16522",
+    "reference_sha256": "2dedd63c107decb4e0ed0e9be49ea89a294bba91c3e52b109cf2db6b7e19a08c",
+    "canvas": [
+      1280,
+      969
+    ]
+  },
+  {
+    "page": "16526",
+    "reference_sha256": "299ca9ab71b512ba531e63b62442d466a0f562c1563ac4766bfba3d101f04061",
+    "canvas": [
+      1280,
+      1118
+    ]
+  },
+  {
+    "page": "16537",
+    "reference_sha256": "72fa90934bf9295908db12d1ab5ae6f589ba70db64e70b18497cb064803408dd",
+    "canvas": [
+      1280,
+      1954
+    ]
+  },
+  {
+    "page": "16589",
+    "reference_sha256": "f8611503121e3ed52847498787461c006300b9e7b451aad90520a8181c49a16f",
+    "canvas": [
+      1280,
+      914
+    ]
+  },
+  {
+    "page": "16596",
+    "reference_sha256": "383f8c58cc01522f32191d5b4a660505d815a9938e4eb60d76e5f63c35266441",
+    "canvas": [
+      1280,
+      741
+    ]
+  },
+  {
+    "page": "16627",
+    "reference_sha256": "d5c1e87d94e9c513a9b21f715b5b281299e5ae6e67574d2e40c8dd979aa4d456",
+    "canvas": [
+      1280,
+      1081
+    ]
+  },
+  {
+    "page": "16639",
+    "reference_sha256": "f737a929d9292f10c0febe1c8d297c2ddb796259c4825149934fa8bf6b329b82",
+    "canvas": [
+      1280,
+      2171
+    ]
+  },
+  {
+    "page": "16691",
+    "reference_sha256": "3a4fec797e046a809faa5bd2adf1c44a51cd1ef1e5fddba9c86d86c7d195b7a1",
+    "canvas": [
+      1280,
+      1693
+    ]
+  },
+  {
+    "page": "16692",
+    "reference_sha256": "6568df319eeb04064637857c340639d99fd14d145159203f984656e5f0790805",
+    "canvas": [
+      1280,
+      1330
+    ]
+  },
+  {
+    "page": "16773",
+    "reference_sha256": "32464e50718acc33256a0129214face2241f1170302c1b4e845062fa20b1d0c5",
+    "canvas": [
+      1280,
+      1349
+    ]
+  },
+  {
+    "page": "16790",
+    "reference_sha256": "7d178a39fc73b8a3e5f5957be4da831e74532ea9092b4e3695b10066c6daf261",
+    "canvas": [
+      1280,
+      1500
+    ]
+  },
+  {
+    "page": "16873",
+    "reference_sha256": "0f6fd8a62cd2f770db1d748976c01e04841e9a6621e048f012db7fd247108789",
+    "canvas": [
+      1280,
+      1359
+    ]
+  },
+  {
+    "page": "16876",
+    "reference_sha256": "6632586027fd4768819c15b88b540a5f39ced68ac96ea8cecc6ef796fc980e77",
+    "canvas": [
+      1280,
+      1315
+    ]
+  },
+  {
+    "page": "16888",
+    "reference_sha256": "bf1ac83b6de51f38acf915775de0023b980c75047b997e0853bf0c78a02c07a9",
+    "canvas": [
+      1280,
+      1411
+    ]
+  },
+  {
+    "page": "16903",
+    "reference_sha256": "490523b2583bab5dd8865038cca18f29c33694f55b943e839b3058d3de355296",
+    "canvas": [
+      1280,
+      2414
+    ]
+  },
+  {
+    "page": "17009",
+    "reference_sha256": "ac54055041670cb66f0e50560b88fafe13aebd0caf88b23556db96e35b492409",
+    "canvas": [
+      1280,
+      1917
+    ]
+  },
+  {
+    "page": "17068",
+    "reference_sha256": "9c17d592f80f430217900f9bb23cb0bdb3a29304ac467f59103c1ec966b70bd2",
+    "canvas": [
+      1280,
+      1655
+    ]
+  },
+  {
+    "page": "17099",
+    "reference_sha256": "c8d4d398f7c933242bb80fc9d56d926a4275702892ea2e19e05bdaf7b4c9542f",
+    "canvas": [
+      1280,
+      1989
+    ]
+  },
+  {
+    "page": "17142",
+    "reference_sha256": "2f9a486d92cd811f4767b32bc5c8d5fef9b865a92e365f4d5155b236b0250bcc",
+    "canvas": [
+      1280,
+      2220
+    ]
+  },
+  {
+    "page": "17268",
+    "reference_sha256": "286c19cb0790e059656e1441760bca68bde78e266038fd083286b961ede0e123",
+    "canvas": [
+      1280,
+      1336
+    ]
+  },
+  {
+    "page": "17322",
+    "reference_sha256": "669a08cd28e08ede20a2da4f384d0cb9b126acfbb9553db310ff28126bd566a0",
+    "canvas": [
+      1280,
+      1688
+    ]
+  },
+  {
+    "page": "17394",
+    "reference_sha256": "f1855d76ed36b1461b9cb9ba9a8ea0a64246d3fcea472bda7053bce3f6eb9d13",
+    "canvas": [
+      1280,
+      2064
+    ]
+  },
+  {
+    "page": "17501",
+    "reference_sha256": "fea06da7ef813f281eb7f84bfa398b8e9d0e8447b8e5221964a4107c1d620b4a",
+    "canvas": [
+      1280,
+      730
+    ]
+  },
+  {
+    "page": "17569",
+    "reference_sha256": "27837f1afca673e59014351c6e166d7d2ef3a44cd7ff0853ec576a141cace9c5",
+    "canvas": [
+      1280,
+      2133
+    ]
+  },
+  {
+    "page": "17632",
+    "reference_sha256": "1ed0ba661638888b37d459ea82bda667a5e4c50f263526e9694868f63551c95a",
+    "canvas": [
+      1280,
+      2472
+    ]
+  },
+  {
+    "page": "17633",
+    "reference_sha256": "bb860295be1db7354913aec2181867d4c37922b90762b1b43031812fb2c3f5d3",
+    "canvas": [
+      1280,
+      3212
+    ]
+  },
+  {
+    "page": "17636",
+    "reference_sha256": "8345f1742fecb3b0b4b82aaa365928f00e8dca940449d906b1691c6ed2f9c1dd",
+    "canvas": [
+      1280,
+      1351
+    ]
+  },
+  {
+    "page": "17639",
+    "reference_sha256": "db9a90ac6ea03c38148664a56cc8d5211b5929b53891f6bff30a44ed3ce530a4",
+    "canvas": [
+      1280,
+      1351
+    ]
+  },
+  {
+    "page": "17655",
+    "reference_sha256": "0848662acbc6fbd45e598681f746049ccb85db7107403a612a6458506f2e598f",
+    "canvas": [
+      1280,
+      1964
+    ]
+  },
+  {
+    "page": "17739",
+    "reference_sha256": "29fa4f8d3e771f0dcbd0c206882137627bd7326c5221e1d02dc36e1738f35c81",
+    "canvas": [
+      1280,
+      768
+    ]
+  },
+  {
+    "page": "17743",
+    "reference_sha256": "265b774cbea321ab9b21fc5ff202b2f32ec58715bda35dc382cf8c83bd1ed242",
+    "canvas": [
+      1280,
+      1771
+    ]
+  }
+]

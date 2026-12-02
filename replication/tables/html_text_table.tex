@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\caption{Text placement and line content on HTML pages rendered by all five conditions. Text-box IoU and line F1 use 439 pages. Center distance uses 438 pages and is normalized by the image diagonal.}
+\label{tab:html_text}
+\begin{tabular}{lrrrr}
+\toprule
+Condition & Text-box IoU $\uparrow$ & Center distance $\downarrow$ & Exact-line F1 $\uparrow$ & Soft-line F1 $\uparrow$ \\
+\midrule
+Image-only & 0.272622 & 0.020227 & 0.631107 & 0.869439 \\
+Raw perception & 0.511893 & 0.010502 & 0.660987 & 0.880481 \\
+Raw perception + feedback & 0.640961 & 0.005525 & 0.745373 & 0.933675 \\
+Structured, no visual feedback & 0.635857 & 0.006297 & 0.731717 & 0.915091 \\
+UniUI full & 0.694029 & 0.003623 & 0.737367 & 0.920754 \\
+\bottomrule
+\end{tabular}
+\end{table*}

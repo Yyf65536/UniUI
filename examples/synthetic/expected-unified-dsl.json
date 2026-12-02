@@ -1,0 +1,105 @@
+{
+  "schema": "uniui-viewport-v4",
+  "canvas": [
+    320,
+    160
+  ],
+  "background": {
+    "color": "#ffffff"
+  },
+  "components": [
+    {
+      "id": "g01",
+      "name": "Continue action",
+      "description": "Synthetic blue button",
+      "box": [
+        0,
+        0,
+        320,
+        160
+      ],
+      "core_box": [
+        24,
+        48,
+        296,
+        112
+      ],
+      "native_box": [
+        0,
+        0,
+        320,
+        160
+      ],
+      "root": {
+        "id": "g01__root",
+        "kind": "row",
+        "role": "Primary continue action",
+        "style": {
+          "paddingLeft": 24,
+          "paddingRight": 24,
+          "paddingTop": 48,
+          "paddingBottom": 48,
+          "backgroundColor": "#ffffff",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "flexWrap": "nowrap",
+          "width": 320,
+          "height": 160
+        },
+        "children": [
+          {
+            "id": "g01__continue",
+            "kind": "button",
+            "role": "Primary action",
+            "layout": "row",
+            "action": "continue",
+            "style": {
+              "width": "100%",
+              "height": 64,
+              "borderRadius": 16,
+              "backgroundColor": "#0040dc",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "flexWrap": "nowrap"
+            },
+            "children": [
+              {
+                "id": "g01__label",
+                "kind": "text",
+                "role": "Button label",
+                "text": "Continue",
+                "style": {
+                  "fontSize": 20,
+                  "lineHeight": 24,
+                  "color": "#ffffff",
+                  "textAlign": "center",
+                  "fontWeight": "600"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "component": "G01Continue",
+      "role": "Primary continue action"
+    }
+  ],
+  "topology": {
+    "flow": {
+      "kind": "group",
+      "id": "g01",
+      "box": [
+        0,
+        0,
+        320,
+        160
+      ]
+    },
+    "layers": []
+  },
+  "bindings": {
+    "shallow_sha256": "92196cc0661f51347b7dc977b6bd2e0196b565023c3378dd161cf3ba1dd7a67a",
+    "local_sha256": "196216e96402baec5055a252c56bd187b2c47d63e2574a505a1d6be01d7cf5d3",
+    "source_sha256": "c2de83b7c8c299c0e0d7b1f3efb47bcf7bd0f5c1ce15b6eb111b92b57568e092"
+  }
+}

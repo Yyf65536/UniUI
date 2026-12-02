@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "issues": [],
+  "host_bound_group": "g06",
+  "payload_rewritten": false,
+  "transport_normalization": [],
+  "original_response_sha256": "577cff5bd699b96d86c6ee961a50a183f9366d25b2f78731c661cc0895aba0bc",
+  "semantic_payload_rewritten": false,
+  "normalization_policy": "Only empty children/nodes aliases outside the authoritative top-level DSL node list. Never drop text, styles, actions, nonempty descendants, unknown annotations or invalid geometry. Flat parent links remain authoritative; the full canonical validator and compiler still run."
+}

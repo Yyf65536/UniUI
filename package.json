@@ -3,10 +3,17 @@
   "private": true,
   "description": "Renderer helper scripts for UniUI.",
   "scripts": {
+    "check:batch-renderer": "node --check renderers/batch-render.js",
     "check:expo-renderer": "node --check renderers/expo-render.js",
-    "check:html-renderer": "node --check renderers/html-render.js"
+    "check:html-renderer": "node --check renderers/html-render.js",
+    "check:flutter-renderer": "node --check renderers/flutter-render.js",
+    "render:batch": "node renderers/batch-render.js",
+    "test:render:html": "node renderers/html-render.js renderers/fixtures/sample.html --output-dir outputs/smoke/html --width 390 --height 844",
+    "test:render:expo": "node renderers/expo-render.js renderers/fixtures/SampleComponent.tsx --expo-dir renderers/expo-runner --output-dir outputs/smoke/expo --device iphone --timeout 120000",
+    "test:render:flutter": "node renderers/flutter-render.js renderers/fixtures/sample.dart --flutter-dir renderers/flutter-runner --output-dir outputs/smoke/flutter --width 375 --height 812 --timeout 180000",
+    "test:render:all": "npm run test:render:html && npm run test:render:expo && npm run test:render:flutter"
   },
   "dependencies": {
-    "playwright": "^1.49.0"
+    "playwright": "1.63.0"
   }
 }

@@ -1,0 +1,2179 @@
+{
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "object",
+      "properties": {
+        "g04": {
+          "type": "object",
+          "properties": {
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false,
+              "description": "Inside-frame layout and appearance only. Host supplies exact source width/height and zero outside margins. Place source internal offsets in padding or nested children; children retain the standard style vocabulary."
+            },
+            "nodes": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 249,
+              "items": {
+                "$ref": "#/$defs/node"
+              }
+            }
+          },
+          "required": [
+            "style",
+            "nodes"
+          ],
+          "additionalProperties": false
+        },
+        "g05": {
+          "type": "object",
+          "properties": {
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false,
+              "description": "Inside-frame layout and appearance only. Host supplies exact source width/height and zero outside margins. Place source internal offsets in padding or nested children; children retain the standard style vocabulary."
+            },
+            "nodes": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 249,
+              "items": {
+                "$ref": "#/$defs/node"
+              }
+            }
+          },
+          "required": [
+            "style",
+            "nodes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "g04",
+        "g05"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "groups"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "style": {
+      "type": "object",
+      "properties": {
+        "borderBottomWidth": {
+          "type": "number",
+          "minimum": 0
+        },
+        "borderRadius": {
+          "type": "number",
+          "minimum": 0
+        },
+        "borderWidth": {
+          "type": "number",
+          "minimum": 0
+        },
+        "flex": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fontSize": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lineHeight": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "marginBottom": {
+          "type": "number",
+          "minimum": 0
+        },
+        "marginLeft": {
+          "type": "number",
+          "minimum": 0
+        },
+        "marginRight": {
+          "type": "number",
+          "minimum": 0
+        },
+        "marginTop": {
+          "type": "number",
+          "minimum": 0
+        },
+        "maxWidth": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+            }
+          ]
+        },
+        "minHeight": {
+          "type": "number",
+          "minimum": 0
+        },
+        "minWidth": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+            }
+          ]
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0
+        },
+        "paddingBottom": {
+          "type": "number",
+          "minimum": 0
+        },
+        "paddingLeft": {
+          "type": "number",
+          "minimum": 0
+        },
+        "paddingRight": {
+          "type": "number",
+          "minimum": 0
+        },
+        "paddingTop": {
+          "type": "number",
+          "minimum": 0
+        },
+        "width": {
+          "anyOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+            }
+          ]
+        },
+        "backgroundColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "borderBottomColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "borderColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "alignItems": {
+          "enum": [
+            "center",
+            "flex-end",
+            "flex-start",
+            "stretch"
+          ]
+        },
+        "alignSelf": {
+          "enum": [
+            "center",
+            "flex-end",
+            "flex-start",
+            "stretch"
+          ]
+        },
+        "justifyContent": {
+          "enum": [
+            "center",
+            "flex-end",
+            "flex-start",
+            "space-around",
+            "space-between"
+          ]
+        },
+        "textAlign": {
+          "enum": [
+            "center",
+            "left",
+            "right"
+          ]
+        },
+        "fontWeight": {
+          "enum": [
+            "100",
+            "200",
+            "300",
+            "400",
+            "500",
+            "600",
+            "700",
+            "800",
+            "900",
+            "bold",
+            "normal"
+          ]
+        },
+        "textDecorationLine": {
+          "enum": [
+            "none",
+            "underline"
+          ]
+        },
+        "flexWrap": {
+          "enum": [
+            "nowrap",
+            "wrap"
+          ]
+        },
+        "fontFamily": {
+          "enum": [
+            "monospace",
+            "serif",
+            "system"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "node": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "row"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "column"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "text"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "fontSize": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "lineHeight": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "textAlign": {
+                  "enum": [
+                    "center",
+                    "left",
+                    "right"
+                  ]
+                },
+                "fontWeight": {
+                  "enum": [
+                    "100",
+                    "200",
+                    "300",
+                    "400",
+                    "500",
+                    "600",
+                    "700",
+                    "800",
+                    "900",
+                    "bold",
+                    "normal"
+                  ]
+                },
+                "textDecorationLine": {
+                  "enum": [
+                    "none",
+                    "underline"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                },
+                "fontFamily": {
+                  "enum": [
+                    "monospace",
+                    "serif",
+                    "system"
+                  ]
+                }
+              },
+              "required": [
+                "fontSize",
+                "lineHeight",
+                "color"
+              ],
+              "additionalProperties": false
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "text",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "button"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "layout": {
+              "type": "string",
+              "enum": [
+                "row",
+                "column"
+              ]
+            },
+            "action": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,60}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "disabled": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "layout",
+            "action",
+            "disabled",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "input"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "fontSize": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "lineHeight": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "textAlign": {
+                  "enum": [
+                    "center",
+                    "left",
+                    "right"
+                  ]
+                },
+                "fontWeight": {
+                  "enum": [
+                    "100",
+                    "200",
+                    "300",
+                    "400",
+                    "500",
+                    "600",
+                    "700",
+                    "800",
+                    "900",
+                    "bold",
+                    "normal"
+                  ]
+                },
+                "textDecorationLine": {
+                  "enum": [
+                    "none",
+                    "underline"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                },
+                "fontFamily": {
+                  "enum": [
+                    "monospace",
+                    "serif",
+                    "system"
+                  ]
+                }
+              },
+              "required": [
+                "fontSize",
+                "lineHeight",
+                "color"
+              ],
+              "additionalProperties": false
+            },
+            "placeholder": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "value": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "placeholderColor": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keyboardType": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "default",
+                    "phone-pad",
+                    "numeric",
+                    "email-address"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "secureTextEntry": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "disabled": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "placeholder",
+            "value",
+            "placeholderColor",
+            "keyboardType",
+            "secureTextEntry",
+            "disabled",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "icon"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "fontSize": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "lineHeight": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "textAlign": {
+                  "enum": [
+                    "center",
+                    "left",
+                    "right"
+                  ]
+                },
+                "fontWeight": {
+                  "enum": [
+                    "100",
+                    "200",
+                    "300",
+                    "400",
+                    "500",
+                    "600",
+                    "700",
+                    "800",
+                    "900",
+                    "bold",
+                    "normal"
+                  ]
+                },
+                "textDecorationLine": {
+                  "enum": [
+                    "none",
+                    "underline"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                },
+                "fontFamily": {
+                  "enum": [
+                    "monospace",
+                    "serif",
+                    "system"
+                  ]
+                }
+              },
+              "required": [
+                "fontSize",
+                "lineHeight",
+                "color"
+              ],
+              "additionalProperties": false
+            },
+            "icon": {
+              "type": "string",
+              "enum": [
+                "add",
+                "arrow-back",
+                "arrow-drop-down",
+                "check",
+                "chevron-left",
+                "close",
+                "info-outline",
+                "person-outline",
+                "search"
+              ]
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "icon",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "checkbox"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "color": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "action": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,60}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "disabled": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "checked": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "action",
+            "disabled",
+            "checked",
+            "parent"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "separator"
+              ]
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "object",
+              "properties": {
+                "borderBottomWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderRadius": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "borderWidth": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "flex": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gap": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "height": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "marginBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "marginTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "minHeight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "minWidth": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "padding": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingBottom": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingLeft": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingRight": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "paddingTop": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "width": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^(?:100|[0-9]{1,2})(?:\\.[0-9]+)?%$"
+                    }
+                  ]
+                },
+                "backgroundColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderBottomColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "borderColor": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "alignItems": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "alignSelf": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "stretch"
+                  ]
+                },
+                "justifyContent": {
+                  "enum": [
+                    "center",
+                    "flex-end",
+                    "flex-start",
+                    "space-around",
+                    "space-between"
+                  ]
+                },
+                "flexWrap": {
+                  "enum": [
+                    "nowrap",
+                    "wrap"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "parent": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,50}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "style",
+            "parent"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

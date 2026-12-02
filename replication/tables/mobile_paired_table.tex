@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\small
+\caption{Mobile quality on baseline-specific paired finite sets. Each entry is comparator / Full on exactly the same pages. Image n applies to SSIM/LPIPS; text n applies to IoU/center distance. Values across different comparator rows are not a common-five-arm comparison.}
+\label{tab:mobile_paired}
+\begin{tabular}{lrrllll}
+\toprule
+Comparator & Image n & Text n & RGB SSIM $\uparrow$ & LPIPS $\downarrow$ & Text-box IoU $\uparrow$ & Center dist. $\downarrow$ \\
+\midrule
+Image-only & 136 & 135 & 0.6600 / 0.7512 & 0.4414 / 0.2234 & 0.1560 / 0.5048 & 0.0426 / 0.0106 \\
+Raw perception & 146 & 145 & 0.6737 / 0.7569 & 0.3958 / 0.2153 & 0.2019 / 0.5166 & 0.0346 / 0.0105 \\
+Raw + feedback & 146 & 145 & 0.6837 / 0.7569 & 0.3397 / 0.2153 & 0.2961 / 0.5166 & 0.0234 / 0.0105 \\
+\bottomrule
+\end{tabular}
+\end{table*}

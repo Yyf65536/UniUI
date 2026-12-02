@@ -1,0 +1,6 @@
+# Preserve whitespace in frozen source snapshots rather than changing their hashes.
+research/** -whitespace
+src/** -whitespace
+archive/** -whitespace
+backends/** -whitespace
+*.csv whitespace=cr-at-eol

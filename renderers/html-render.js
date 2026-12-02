@@ -4,6 +4,7 @@ const fs = require("fs");
 const path = require("path");
 const { pathToFileURL } = require("url");
 const { chromium } = require("playwright");
+const { captureDiagnostics } = require("./capture-diagnostics");
 
 function parseArgs(argv) {
   const args = {
@@ -56,6 +57,8 @@ function parseArgs(argv) {
 }
 
 async function render(args) {
+  const startedAt = new Date();
+  const startedMs = Date.now();
   const htmlPath = path.resolve(args.html);
   const outputDir = path.resolve(args.outputDir);
   if (!fs.existsSync(htmlPath)) {
@@ -68,12 +71,43 @@ async function render(args) {
 
   const browser = await chromium.launch({ headless: true });
   try {
-    const page = await browser.newPage();
-    await page.setViewportSize({ width: args.width, height: args.height });
+    const page = await browser.newPage({ viewport: { width: args.width, height: args.height } });
+    const consoleErrors = [];
+    const pageErrors = [];
+    const failedRequests = [];
+    page.on("console", (message) => {
+      if (message.type() === "error") consoleErrors.push(message.text());
+    });
+    page.on("pageerror", (error) => pageErrors.push(error.stack || error.message));
+    page.on("requestfailed", (request) => {
+      failedRequests.push({
+        url: request.url(),
+        error: request.failure()?.errorText || "unknown error",
+      });
+    });
     await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle", timeout: args.timeoutMs });
     await page.waitForTimeout(1000);
-    await page.screenshot({ path: screenshotPath, fullPage: args.fullPage });
+    const diagnostics = await captureDiagnostics(page);
+    await page.screenshot({ path: screenshotPath, fullPage: args.fullPage, animations: "disabled" });
+    fs.writeFileSync(path.join(outputDir, `${basename}.json`), JSON.stringify({
+      renderer: "html-playwright",
+      source: htmlPath,
+      width: args.width,
+      height: args.height,
+      fullPage: args.fullPage,
+      screenshot: screenshotPath,
+      startedAt: startedAt.toISOString(),
+      durationMs: Date.now() - startedMs,
+      consoleErrors,
+      pageErrors,
+      failedRequests,
+      diagnostics,
+      browserVersion: browser.version(),
+    }, null, 2));
     console.log(`Screenshot saved to ${screenshotPath}`);
+    if (pageErrors.length) {
+      throw new Error(`Page JavaScript error(s):\n${pageErrors.join("\n")}`);
+    }
   } finally {
     await browser.close();
   }

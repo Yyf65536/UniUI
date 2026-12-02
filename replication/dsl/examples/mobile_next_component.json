@@ -1,0 +1,82 @@
+{
+  "id": "g04",
+  "name": "Primary Action Area",
+  "description": "A prominent blue \"Next\" button spanning the width of the form that submits the entered name information and advances the user to the next step.",
+  "native_box": [
+    0.0,
+    829.5000348909658,
+    1440.0,
+    1148.1123140186917
+  ],
+  "box": [
+    0,
+    216.12785,
+    375,
+    299.1429
+  ],
+  "core_box": [
+    10.4167,
+    224.5958,
+    357.5521,
+    275.1429
+  ],
+  "native_core_box": [
+    40,
+    862,
+    1373,
+    1056
+  ],
+  "region_rule": "v4 recursive flow ownership with24px vertical context; explicit reviewed layer uses source core",
+  "root": {
+    "id": "g04__root",
+    "kind": "row",
+    "role": "Prominent blue Next button spanning the form width that submits the name and advances",
+    "style": {
+      "paddingBottom": 24.0,
+      "paddingLeft": 10.4167,
+      "paddingRight": 17.4479,
+      "paddingTop": 8.46795,
+      "backgroundColor": "#ffffff",
+      "alignItems": "center",
+      "justifyContent": "flex-start",
+      "flexWrap": "nowrap",
+      "width": 375,
+      "height": 83.01505
+    },
+    "children": [
+      {
+        "id": "g04__g04_next",
+        "kind": "button",
+        "role": "Primary blue Next button submitting the name and advancing",
+        "layout": "row",
+        "action": "next",
+        "style": {
+          "borderRadius": 25.5,
+          "height": 50.5471,
+          "width": "100%",
+          "backgroundColor": "#0040dc",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "flexWrap": "nowrap"
+        },
+        "children": [
+          {
+            "id": "g04__g04_next_label",
+            "kind": "text",
+            "role": "Next button label",
+            "text": "Next",
+            "style": {
+              "fontSize": 20,
+              "lineHeight": 24,
+              "color": "#ffffff",
+              "textAlign": "center",
+              "fontWeight": "600"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "component": "G04PrimaryAction",
+  "role": "Prominent blue Next button spanning the form width that submits the name and advances"
+}
