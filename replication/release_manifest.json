@@ -395,8 +395,8 @@
     },
     {
       "path": "renderers/arkts-runner/oh-package-lock.json5",
-      "bytes": 976,
-      "sha256": "58e89b503a9efc57d6fa7a3c05d0acbf7cee784fdfa1fcc47bff31394fdaab59",
+      "bytes": 975,
+      "sha256": "63261e4afee2280ca28b240d99956d666f0efc6be6b2cc76dd53470c10d3cf71",
       "publication_basis": "project-authored fixture/runner or dependency manifest; no dependency binaries"
     },
     {
