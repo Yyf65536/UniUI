@@ -1,7 +1,7 @@
 {
   "review": "path/type, provenance, credential-literal and workstation-path checks plus documented artifact-class review",
   "manifest_excludes_self": true,
-  "file_count": 1116,
+  "file_count": 1121,
   "files": [
     {
       "path": ".gitattributes",
@@ -119,8 +119,8 @@
     },
     {
       "path": "docs/NEW_RUNS.md",
-      "bytes": 3807,
-      "sha256": "e312528f1eac5cb7ac3e708e4f8ee7e273b64676f8248ad1f6ea22667c29a329",
+      "bytes": 5700,
+      "sha256": "6dab84e5c3718f303e422b3f29c9123d2b15fc685bdc47f34ae63f1d541665c2",
       "publication_basis": "release support code, documentation, license or configuration"
     },
     {
@@ -1001,8 +1001,8 @@
     },
     {
       "path": "replication/source_inventory.json",
-      "bytes": 372517,
-      "sha256": "24368e2ab17c9d223c7ba5e9d4f3f92c0a0a2171b1e1e127e100a281f999347b",
+      "bytes": 373240,
+      "sha256": "8f11931f24f6ed26667d09b0421591fc5b5e557a305506b5ab4f2e987687261e",
       "publication_basis": "normalized numeric/hash records, contract examples, or generated tables"
     },
     {
@@ -1549,6 +1549,18 @@
       "path": "research/html_generation_v5/accounting_v2.py",
       "bytes": 4019,
       "sha256": "82db75acabe4e78cd26d8311b00f94010338c1a9b024430ff9a7f93aad68bd2d",
+      "publication_basis": "first-party experimental source or documented portable extraction"
+    },
+    {
+      "path": "research/html_generation_v5/capture_borders_v11.cjs",
+      "bytes": 2483,
+      "sha256": "2465b8316c5cd62aff90634c797f36433177072d75965e0573bd24c21aa539b8",
+      "publication_basis": "first-party experimental source or documented portable extraction"
+    },
+    {
+      "path": "research/html_generation_v5/capture_text_v7.cjs",
+      "bytes": 3186,
+      "sha256": "05916c7fcdc0aeb3cfec2f4b3eeecd9b3f3c3a1d3358378a7d612d6fb60979e9",
       "publication_basis": "first-party experimental source or documented portable extraction"
     },
     {
@@ -3977,8 +3989,8 @@
     },
     {
       "path": "research/paper_pipeline_html_v1/overall_ten_feedback.py",
-      "bytes": 10213,
-      "sha256": "c8b15541d96482f150677d0e4c1db03f0e25eaa2c5c1a4e9230d18059500f0ff",
+      "bytes": 10217,
+      "sha256": "150d6c6e5f40d4a8aaac91a4a9db8f3508a87921c37378d3d2f7ec075efc4de1",
       "publication_basis": "first-party experimental source or documented portable extraction"
     },
     {
@@ -6124,6 +6136,12 @@
       "publication_basis": "first-party experimental source or documented portable extraction"
     },
     {
+      "path": "scripts/analyze_html_ablations.py",
+      "bytes": 4068,
+      "sha256": "4a3269891840a991c2f2d7c64d4738e3e0597a1ef629bae1ae68aebaa988ddff",
+      "publication_basis": "release support code, documentation, license or configuration"
+    },
+    {
       "path": "scripts/audit_release.py",
       "bytes": 2767,
       "sha256": "00518fb17283602c68946f51d9395db8a3673758a5e89b3ca4e7d86ebb1ff4ca",
@@ -6148,6 +6166,12 @@
       "publication_basis": "release support code, documentation, license or configuration"
     },
     {
+      "path": "scripts/html_ablation_statistics.py",
+      "bytes": 14437,
+      "sha256": "d68ab91c76bf594675c45187e225bb7fbc0088a320ce43136fe7683f6a6c8423",
+      "publication_basis": "release support code, documentation, license or configuration"
+    },
+    {
       "path": "scripts/prepare_inputs.py",
       "bytes": 1642,
       "sha256": "4870638e4891db2f258044ea84d8ec7e6e209cbf4c369d27d701500c65c40349",
@@ -6163,6 +6187,12 @@
       "path": "scripts/render_arkts.py",
       "bytes": 3703,
       "sha256": "e144d8a14887db9e7a2b32134c9e6b875592e44d4276750853503669bd5b4e0a",
+      "publication_basis": "release support code, documentation, license or configuration"
+    },
+    {
+      "path": "scripts/run_html_ablation.py",
+      "bytes": 8571,
+      "sha256": "6a56402afccd6bd99f0de04aee8036056cebbb51f97136f586088f704155244a",
       "publication_basis": "release support code, documentation, license or configuration"
     },
     {

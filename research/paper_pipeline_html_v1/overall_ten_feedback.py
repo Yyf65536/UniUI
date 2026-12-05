@@ -10,7 +10,6 @@ import time
 import numpy as np
 from PIL import Image
 
-from evaluate_html import DEFAULT_IGNORED_STRUCT_TAGS, evaluate_pair
 from paper_canvas_surface_v1 import html_underlay, reveal, surface, surround_color
 from paper_pipeline_v1.pipeline import adapt
 from paper_repeat_frames_v1 import repair as repair_frames
@@ -173,6 +172,7 @@ def paired(rows,left,right):
 
 
 def report(output):
+    from evaluate_html import DEFAULT_IGNORED_STRUCT_TAGS, evaluate_pair
     p=read(output/'PROTOCOL.json')
     rows={}
     models={}
